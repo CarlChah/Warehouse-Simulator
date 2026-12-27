@@ -1,6 +1,6 @@
 # Warehouse Simulator
 
-[![Tests](https://github.com/CarlChah/Warehouse-Simulator-/actions/workflows/test.yml/badge.svg)](https://github.com/CarlChah/Warehouse-Simulator-/actions/workflows/test.yml)
+[![Tests](https://github.com/CarlChah/Warehouse-Simulator/actions/workflows/test.yml/badge.svg)](https://github.com/CarlChah/Warehouse-Simulator/actions/workflows/test.yml)
 
 **Built for a distribution center or 3PL that keeps missing its ship times and has to choose: more people, a better way of working, or automation.**
 
