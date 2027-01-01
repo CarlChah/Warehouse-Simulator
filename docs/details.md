@@ -6,38 +6,55 @@ The short version is in the [README](../README.md). This page has everything els
 
 Use the live link above, or download the repo and open `index.html`. It is one self-contained page: no install and no server. The files you load stay in your browser.
 
-**In a hurry?** The first screen has a link straight to the finished business case for the sample. The days behind it were simulated beforehand, so it opens at once; press **Run again** to watch them run live, as your own data does. From there, **Watch it next to today** shows the difference in motion.
+**In a hurry?** Click through the seven setup steps with the sample as it is, open the **Business case** page. The sample's days were simulated beforehand, so the answer is there at once; press **Run again** to watch them run live, as your own data does.
 
 ## How it works
 
-### 1. Start with your data, your warehouse and your goal
+### 1. Tailor it to your operation
 
-Drop in an Excel or CSV export of your orders or products, or use the sample. Drop in an AutoCAD drawing (DXF) of the floor plan to get your own building, dock doors and racks, or say how pallets are stored. Then set how many people you have today, and how many orders must leave on time. If your file does not describe the warehouse, one click sizes a building, doors and crew for your volumes. The **Your data** tab then shows which products make the picks, how long stock would last, which pallets are slow and how much money sits in them, and what that means for the floor.
+Seven short steps describe your warehouse from end to end before the day runs: orders, building and doors, storage, people, picking, automation, and the day to run with your goal.
+
+![The setup, step by step, with the floor plan and the choices so far on the right](setup.jpg)
+
+Drop in an Excel or CSV export of your orders or products, or use the sample. An AutoCAD drawing (DXF) of the floor plan fills in the building, dock doors and racks. If your file does not describe the warehouse, one click sizes a building, doors and crew for your volumes.
+
+**Tailor the simulation to your operation** at the top of the page opens the same steps again. Changing a setting restarts the day, and the page says so first. Leave everything as it is, or undo your changes, and the day carries on where it was.
 
 New to it? **Show me around** is a six-stop walkthrough on the real screen that teaches how to use the tool.
 
 ### 2. Watch the day run
 
+The pages sit in one row at the top, and each one says what it is for. **Live** is the first.
+
 - **In 3D or as a floor plan:** follow a picker or a truck, or color the floor by storage fill or traffic. On a slow computer the 3D picture lowers its own detail to stay smooth; the Key has the setting.
 - **A dashboard with only what matters:** progress and projected finish by area, every departure against its cut-off, orders at risk, crew load, and one recommendation you can apply with a click.
 - **Break something:** a reach truck fails, the wrapper jams, a rush order lands, a carrier comes early. Then call temps, move people or ask a trailer to wait, and see if the shift copes.
-- **Change anything:** how many rows of single-deep and double-deep racks, doors, crew, picking method, walking route, pallet jacks, robots, labor standards. The same orders run again, so any difference comes from the change.
 
-### 3. See what your warehouse needs
+### 3. Try a change next to what you have
 
-The **Improve** tab runs your days as they are, then the same days with four picking styles, better slotting and three levels of automation. For each one, and for all of them together, it finds the smallest crew and the equipment that still meet your service level and get the day's pallets into the racks. About 180 whole shifts run in the background, in a minute or two.
+On the **Compare** page you pick a change, such as another route, two more pickers or double-deep racks, and the floor splits in two: your setup on the left, and the same orders and trucks with your change on the right, by the same clock. The numbers stand next to each floor and the differences count up as they happen: orders left on time and at risk, lines picked, miles walked and who is busiest. One click makes the change your setup. To check that it was not one lucky day, run the setups over 1, 5 or 10 days.
 
-![The Improve tab: today, then picking style, slotting, automation and what the warehouse needs](improve.jpg)
+![Two setups on the same day, side by side](compare.jpg)
+
+On the **Automation** page you choose the technologies on the left, from mobile robots to crane storage and robot arms, and how many of each. Your warehouse runs the same day with and without them on the right, one at a time or side by side. When the shift ends, the page says what it costs and when it pays back.
+
+![The Automation page: technologies on the left, the same day without and with them on the right](automation.jpg)
+
+### 4. Let it find the best setup
+
+On the **Find the best setup** page you choose the goal and the simulator looks for the way there. It runs your days as they are, then the same days with four picking styles, better slotting and three levels of automation. For each one, and for all of them together, it finds the smallest crew and the equipment that still meet your service level and get the day's pallets into the racks. About 180 whole shifts run in the background, in a minute or two.
+
+![The best setup for the goal: today, then other ways of picking, products moved, automation and the recommended setup](improve.jpg)
 
 On the sample data, 26 people ship 76% of the orders on time today, and it would take 28 to reach 99% by working the same way. With wave picking, the shortest walking route, longer pallet jacks and 543 products moved to better places, 23 people do it, for 11% less a day than today.
 
-The list of moves can be downloaded, setups can be compared side by side over 1, 5 or 10 days, and a report prints the result. Other tabs go deeper into the dock, storage layouts, twelve months of seasonality, and the payback of automation.
+The list of moves can be downloaded, and a report prints the result. The pages under Details go deeper into your data, the dock, storage layouts and twelve months of seasonality.
 
-### 4. Take the decision to your boss
+### 5. Decide, and see if it pays off
 
-The **Business case** tab turns those runs into one decision, on screen and on paper.
+The **Business case** page answers three questions: what staying as you are costs, which option to choose, and how sure the answer is.
 
-![The Business case tab: what doing nothing costs, the options, the recommended one and when it pays back](case.jpg)
+![The Business case page: what staying as you are costs, the options, the recommended one and when it pays back](case.jpg)
 
 On the sample data:
 
@@ -57,7 +74,7 @@ On the sample data:
 
 ![Today's warehouse and the recommended one side by side at 1:23 PM: 30 orders have missed their truck in one, none in the other](side-by-side.jpg)
 
-Robots look good next to today. Next to better picking and slotting, their extra $1.15M takes almost five years to come back, so the advice is to change the way of working first. A crew only counts as enough when it also puts the day's pallets away: one that ships every order and leaves the dock full is not a saving. The tab also shows:
+Robots look good next to today. Next to better picking and slotting, their extra $1.15M takes almost five years to come back, so the advice is to change the way of working first. A crew only counts as enough when it also puts the day's pallets away: one that ships every order and leaves the dock full is not a saving. The page also shows:
 
 - **What to ask the carriers:** what later pickups are worth. In the sample, half an hour takes orders on time from 76% to 89% for free, and an hour to 93%. That is not the goal, but it is a phone call.
 - **Until it runs:** what overtime would do from next week. In the sample, the same 26 people starting an hour and a half earlier ship 100% on time, but that costs $34K a month in extra pay and saves $23K in late charges. It is a stopgap, and the case says so.
