@@ -27,16 +27,21 @@ a{color:#8fb8f0}
 .seg{display:inline-flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}.seg button{cursor:pointer;border:0;background:transparent;padding:6px 10px;font:500 12.5px var(--body);color:var(--muted);transition:background .15s,color .15s}.seg button:hover{color:var(--ink)}.seg button[aria-pressed=true]{background:rgba(255,255,255,.13);color:var(--ink)}
 .seg.wide{display:flex}.seg.wide button{flex:1;font:600 13px var(--body);padding:8px 10px}
 .seg.mode button[aria-pressed=true],.seg.dim button[aria-pressed=true]{background:var(--acc);color:#0b1018}
-.setbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;padding:8px 16px;background:var(--panel2);border-bottom:1px solid var(--line)}
-.setbar button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 10px;align-items:center;padding:6px 10px 6px 8px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:border-color .15s,background .15s}
-.setbar button:hover{border-color:rgba(255,255,255,.3)}.setbar button[aria-expanded=true]{border-color:var(--acc);background:rgba(75,146,241,.12)}.setbar button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.setbar i{grid-row:1/3;width:30px;height:30px;border-radius:8px;background:rgba(75,146,241,.13);color:#8fb8f0;display:grid;place-items:center}
-.setbar b{font:600 13.5px/1.25 var(--body);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.setbar span{font-size:12px;line-height:1.3;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.setbar{flex:1;min-width:0;display:flex;align-items:center;gap:14px}.setbar .btn{padding:9px 15px;font-size:14px;flex:none}.setbar p{margin:0;font-size:12.5px;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wiz{width:min(1180px,100%);height:min(840px,calc(100vh - 40px));display:flex;flex-direction:column;padding-top:22px}.wiz .sthead small{font:500 13px var(--body);color:var(--muted)}.wiz h1{margin-top:3px}.wiz .sub{margin-bottom:14px}
+.wsteps{list-style:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:0 0 14px;padding:0}.wsteps button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;border-top:3px solid var(--line2);padding:7px 2px 2px;font:600 13px/1.25 var(--body);color:var(--muted);transition:color .15s,border-color .15s}.wsteps button:hover:enabled{color:var(--ink)}.wsteps button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}.wsteps .done{border-color:#3b6fb5;color:var(--ink2)}.wsteps [aria-current]{border-color:var(--acc);color:var(--ink)}.wsteps button:disabled{cursor:default}
+.wwarn{margin:0 0 12px;padding:9px 13px;border:1px solid rgba(250,178,25,.45);border-radius:10px;background:rgba(250,178,25,.09);font-size:13.5px;line-height:1.45;color:#f6dca6}.wwarn b{color:#fff0cf}
+.wb{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px}.wmain{overflow:auto;padding:2px 12px 16px 2px;scrollbar-width:thin;scrollbar-color:#3a3d44 transparent}.wmain>#wdyn:not(:empty){display:grid;gap:10px;margin-bottom:14px}.wside{min-height:0;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel2);scrollbar-width:thin;scrollbar-color:#3a3d44 transparent}.wside canvas{display:block;width:100%;height:210px;background:#0e0f11;border-radius:12px 12px 0 0}.wside dl{margin:0;padding:6px 14px 10px}.wside dl div{padding:7px 0;border-top:1px solid var(--line)}.wside dl div:first-child{border-top:0}.wside dt{font-size:12px;color:var(--muted)}.wside dd{margin:0;font:600 13.5px/1.35 var(--body)}.wside dd span{font-weight:400;color:var(--ink2)}.wside .on dt{color:#8fb8f0}.wside .off{opacity:.45}
+.wsec .fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 30px}.wsec .f label{font-size:13.5px}.wsec .f output{font-size:13px}.f.num{grid-template-columns:1fr auto 34px auto}.f.num output{text-align:center;font:600 16px/1 var(--body)}.nb{all:unset;cursor:pointer;width:28px;height:28px;border:1px solid var(--line2);border-radius:8px;text-align:center;font:500 17px/27px var(--body);color:var(--ink2);box-sizing:border-box}.nb:hover{color:var(--ink);border-color:rgba(255,255,255,.4)}.nb:focus-visible{outline:2px solid var(--acc)}
+.wsec .scen{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.wsec .sc{padding:9px 11px 10px}.wsec .sc svg{height:52px}.wsec .sc b{font-size:14px}.wsec .sc span{font-size:12.5px;line-height:1.35}.wsec .sc em{font:500 12px var(--body)}.wsec .mixrow{grid-template-columns:1fr 1fr}.wsec .hint{font-size:12.5px}.wsec h5,.num1{margin:18px 0 8px;font:600 14.5px/1.3 var(--body);color:var(--ink)}.wsec .cadopt{margin-bottom:4px;width:100%}.wsec .sits{margin:0}
+.auts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.num1 i{display:inline-grid;place-items:center;width:21px;height:21px;margin-right:8px;border-radius:50%;background:var(--acc);color:#0b1018;font:700 12.5px var(--body)}.num1 small{margin-left:8px;font-weight:400;font-size:12.5px;color:var(--muted)}#autoOut{display:flex;flex-direction:column;gap:12px}#techPanel h5{margin:14px 0 8px;font:600 14px/1.3 var(--body)}
+.note1{position:fixed;left:50%;top:66px;transform:translateX(-50%);z-index:38;max-width:min(620px,calc(100vw - 24px));padding:10px 16px;border:1px solid rgba(250,178,25,.5);border-radius:11px;background:#2a2313;color:#f9e6bd;font-size:14px;line-height:1.4;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.cmpst{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px 12px}.cmpst section{display:flex;flex-direction:column;min-width:0;min-height:0;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:#0e0f11}.cmpst section+section{border-color:var(--acc)}.vsh{display:flex;align-items:center;gap:8px 18px;padding:8px 14px;border-bottom:1px solid var(--line)}.vsh>div:first-child{flex:1;min-width:0}.vsh h3{margin:0;font:700 19px/1.15 var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vsh p{margin:0;font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vsn{text-align:right;white-space:nowrap}.vsn b{display:block;font:700 27px/1 var(--display);font-variant-numeric:tabular-nums}.vsn.ok b{color:#6ee29a}.vsn b.bad{color:#ff8a7c}.vsn span{font-size:11.5px;color:var(--muted)}.vsc{position:relative;flex:1;min-height:130px}.vsc canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.vsw{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;background:rgba(10,11,13,.72);font:600 16px/1.4 var(--body)}
+.vsg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;margin-top:12px}.vsg h5{margin:0 0 8px;font:600 14.5px/1.3 var(--body)}.vsf{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}.vsf label,.vsf .vf{display:flex;flex-direction:column;gap:3px;font-size:12.5px;color:var(--muted)}.vsf select{font:500 13.5px var(--body);color:var(--ink);background:#1b1c20;border:1px solid var(--line2);border-radius:8px;padding:6px 8px;width:100%}.vsf .diff select,.vsf .diff .cst{border-color:var(--acc)}.vsf em{font-style:normal;color:#8fb8f0}.cst{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line2);border-radius:8px;background:#1b1c20}.cst b{color:var(--ink);font:600 14px var(--body)}.cst button{all:unset;cursor:pointer;width:34px;height:31px;text-align:center;font-size:17px;color:var(--ink2)}.cst button:hover:enabled{color:var(--ink);background:rgba(255,255,255,.08)}.cst button:disabled{opacity:.3}.cst button:focus-visible{outline:2px solid var(--acc)}.vssay{margin:0 0 8px;font-size:14px;line-height:1.5;color:var(--ink2)}.vssay b{color:var(--ink)}.chip[aria-pressed=true]{border:1px solid var(--acc);background:rgba(75,146,241,.16);color:var(--ink)}
+.tabs .grp{margin:0 4px 0 14px;padding-left:16px;border-left:1px solid var(--line2);font-size:12.5px;color:var(--muted);white-space:nowrap}
+.caseh{margin:18px 0 0;font:600 14.5px/1.3 var(--body)}@media(max-width:760px){.vsg{grid-template-columns:minmax(0,1fr)}#vsNow th,#vsNow td{padding-left:4px;padding-right:4px;font-size:12px;white-space:normal;letter-spacing:0}}.fold{border-top:1px solid var(--line);margin-top:0!important}.fold>summary{cursor:pointer;padding:12px 0;font:600 14.5px/1.3 var(--body);color:var(--ink)}.fold>summary span{font-weight:400;font-size:13px;color:var(--muted);margin-left:8px}.fold[open]{padding-bottom:14px}.fold .case2{margin-top:4px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
-.drawer{width:352px;flex:none;border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-height:0}
-.dh{display:flex;align-items:center;justify-content:space-between;padding:12px 12px 8px 16px}.dh h2{margin:0;font:600 20px/1 var(--display)}
 .x{all:unset;cursor:pointer;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:400 22px/1 var(--body);color:var(--muted)}.x:hover{background:rgba(255,255,255,.08);color:var(--ink)}.x:focus-visible{outline:2px solid var(--acc)}
-.db{flex:1;overflow:auto;padding:0 16px 20px;scrollbar-width:thin;scrollbar-color:#3a3d44 transparent}
 .hint.first{margin:0 0 10px}
 details.more{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}details.more summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--ink2);margin-bottom:8px}
 .f{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:center;margin:9px 0}
@@ -101,7 +106,7 @@ details.more{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}d
 .fit{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
 .fit div{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:6px 7px}.fit b{display:block;font:600 19px/1.1 var(--display)}.fit span{font-size:11px;color:var(--muted)}
 .fit .bad b{color:var(--serious)}.fit .ok b{color:#4ade80}
-.techs{display:flex;flex-direction:column;gap:6px}
+.techs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
 .tc{border:1px solid var(--line);border-radius:8px;background:var(--panel2);padding:8px 10px}
 .tc[data-on=true]{border-color:var(--acc);background:rgba(75,146,241,.08)}.tc[data-dis=true]{opacity:.55}
 .tc label.h{display:grid;grid-template-columns:18px 1fr auto;gap:8px;align-items:start;cursor:pointer}
@@ -206,7 +211,7 @@ canvas#cv,canvas#cv3{position:absolute;left:0;top:0;display:block;cursor:grab}ca
 .goalrow{display:flex;gap:10px 28px;flex-wrap:wrap}.goalrow .lb{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}.goalrow .seg button{padding:8px 12px;font-weight:600}.goalrow .seg button[aria-pressed=true]{background:var(--acc);color:#0b1018}
 .stfoot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px;padding-top:16px;border-top:1px solid var(--line)}.stfoot p{margin:0 auto 0 0;color:var(--ink2);font-size:13.5px;line-height:1.5}.stfoot p b{color:var(--ink)}.stnow{display:block}
 .stfoot .go{font-size:16px;padding:12px 22px;border-radius:10px}
-@media (min-width:761px){#stbox>.stfoot,#dbox>.stfoot,#cbox>.stfoot{position:sticky;bottom:-20px;z-index:3;margin:14px -30px -22px;padding:14px 30px 18px;background:#131417;border-radius:0 0 18px 18px}}
+@media (min-width:761px){#stbox>.stfoot{margin:0 -30px -22px;padding:14px 30px 18px}#dbox>.stfoot,#cbox>.stfoot{position:sticky;bottom:-20px;z-index:3;margin:14px -30px -22px;padding:14px 30px 18px;background:#131417;border-radius:0 0 18px 18px}}
 .need{margin-top:9px;padding:11px 14px;border-radius:11px;background:rgba(255,255,255,.035);font-size:13px;color:var(--ink2);line-height:1.5}.need .row{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.need b{color:var(--ink)}
 .dash .lead{margin:0 0 10px;font-size:13px;color:var(--ink2)}.dash .lead b{color:var(--ink)}
 .frow{margin:0 0 12px}.frow>span{display:block;font-size:12.5px;color:var(--muted);margin-bottom:5px}.frow .seg{display:flex}.frow .seg button{flex:1;font-weight:600}
@@ -262,18 +267,18 @@ td small{color:var(--muted)}.good{color:#4ade80}.bad{color:#f29a9a}.warnc{color:
 .stdgrid h5{grid-column:1/-1;margin:8px 0 0;font:600 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 canvas#gantt{display:block;width:100%}
 .note{font-size:12px;color:var(--muted);margin:8px 0 0}
-html.embed,html.embed body{overflow:hidden}.embed .top,.embed .setbar,.embed .drawer,.embed .dashp,.embed .transport,.embed .stagebar,.embed .floorhint,.embed .toast,.embed .issues,.embed #endbar{display:none!important}.embed .cvbox{height:100vh;min-height:0}
+html.embed,html.embed body{overflow:hidden}.embed .top,.embed .note1,.embed .dashp,.embed .transport,.embed .stagebar,.embed .floorhint,.embed .toast,.embed .issues,.embed #endbar{display:none!important}.embed .cvbox{height:100vh;min-height:0}
 .work{min-width:0}.stagerow{display:flex;min-width:0;min-height:0}.floor{flex:1}
 /* desktop: everything on one screen. The stage takes what the dashboard leaves; long tables scroll inside the dashboard. */
 @media (min-width:1000px) and (min-height:620px){html:not(.embed) body{height:100vh;display:flex;flex-direction:column;overflow:hidden}html:not(.embed) .work{flex:1;min-height:0;display:flex;flex-direction:column}
   html:not(.embed) .stagerow{flex:1 1 0;min-height:200px}html:not(.embed) .floor{display:flex;flex-direction:column}html:not(.embed) .cvbox{flex:1;height:auto;min-height:0}
   .dashp{flex:none;display:flex;flex-direction:column;min-height:0}.dash{height:45vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#3a3d44 transparent}}
-.full .top,.full .setbar,.full .drawer{display:none!important}
+.full .top{display:none!important}
 @media (max-width:1250px){.live{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(6,minmax(0,1fr))}.pn{height:148px}.sits button{padding:6px 10px}}
-@media (max-width:999px){.setbar{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding:0 12px}.setbar button{flex:0 0 190px;scroll-snap-align:start}.top{flex-wrap:wrap}.sits{order:3;width:100%;margin:0}.acts{margin-left:auto}
-  .drawer{position:fixed;inset:0;width:auto;z-index:35;border:0}.drawer .dh{padding-top:16px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.krow{grid-template-columns:repeat(3,1fr)}.panels{grid-auto-flow:row}.pn{height:auto;max-height:230px}}
+@media (max-width:999px){.top{flex-wrap:wrap}.setbar{order:3;flex:1 0 100%}.acts{margin-left:auto}.wb{grid-template-columns:minmax(0,1fr)}.wside{display:none}.vsg{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.krow{grid-template-columns:repeat(3,1fr)}.panels{grid-auto-flow:row}.pn{height:auto;max-height:230px}}
 @media (max-width:760px){.colg,.colg details>div{grid-template-columns:minmax(0,1fr)}.cadg{grid-template-columns:minmax(0,1fr)}.rfig li{grid-template-columns:minmax(0,1fr) auto}.rfig .rsc{grid-column:1/-1;grid-row:2;margin-top:4px}.rfig p{grid-column:1/-1}.sthead{flex-direction:column;gap:0}.sthead .tourbtn{margin-bottom:16px}.opts.srcs{grid-template-columns:minmax(0,1fr)}.crewrow{grid-template-columns:repeat(2,minmax(0,1fr))}.goalrow .seg{flex-wrap:wrap}.charts3{grid-template-columns:1fr}.cmpgrid,.verdict{grid-template-columns:1fr 1fr}.bar{grid-template-columns:110px 1fr 90px}.krow,.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .top{padding:10px 12px}.brand b{font-size:20px}#setupBtn,#fullBtn{display:none}.setbar{padding:8px 12px}
+  .top{padding:10px 12px}.brand b{font-size:20px}#fullBtn{display:none}.setbar p{display:none}.setbar .btn{flex:1;justify-content:center}.wiz{height:100dvh;min-height:0!important}.wiz .sthead{flex-direction:row}.wiz .sub{display:none}.wiz .sthead{flex-direction:row;align-items:flex-start;gap:10px}.wiz .sthead>div{flex:1}.wiz .sthead .tourbtn{margin:0;padding:6px 9px;font-size:12px}.wiz .sthead h1{margin-bottom:12px}.wsteps{gap:4px}.wsteps button{font-size:0;padding:0}.wsec .fg{grid-template-columns:minmax(0,1fr)}.auts{grid-template-columns:1fr 1fr}.cmpst{grid-template-columns:minmax(0,1fr)}.cmpst section{height:300px}.vsf{grid-template-columns:minmax(0,1fr)}.tabs .grp{display:none}
   .cvbox{height:clamp(320px,104vw,60vh)}.stagebar{position:static}.stagel{position:absolute;z-index:3;left:8px;top:8px;right:8px;gap:6px}.mapctl{position:absolute;z-index:3;bottom:8px;right:8px;left:8px}.floorhint{display:none}.stagel .seg button{padding:9px 11px}.mapctl button{padding:9px 11px}.mapctl button.z{width:36px;padding:9px 0}#labels3,.mapctl .z,#keyBtn{display:none}.verdictline{flex-wrap:nowrap}.verdictline>span{flex:1}
   .legend.float{top:auto;bottom:92px;left:8px;right:8px}.card.float{bottom:auto;top:56px;left:8px;width:min(272px,calc(100% - 16px))}.toast{bottom:auto;top:58px;left:8px;max-width:calc(100% - 16px)}.cap3{top:58px}
   .transport{flex-wrap:wrap;gap:8px 10px;padding:8px 12px}.transport .track{order:9;flex:1 0 100%;margin:0}.transport .seg{margin-left:auto}.transport .btn,.transport .seg button{padding:9px 10px}
@@ -287,113 +292,11 @@ html.embed,html.embed body{overflow:hidden}.embed .top,.embed .setbar,.embed .dr
 <body>
 <header class="top">
   <a class="brand" href="./" aria-label="Warehouse Simulator, start again"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#4b92f1"/><path d="M10 27 32 13l22 14v25h-7V31H17v21h-7z" fill="#0c0d0f"/><rect x="21" y="35" width="10" height="8" rx="1.5" fill="#0c0d0f"/><rect x="33" y="35" width="10" height="8" rx="1.5" fill="#0c0d0f"/><rect x="21" y="45" width="10" height="8" rx="1.5" fill="#0c0d0f"/><rect x="33" y="45" width="10" height="8" rx="1.5" fill="#0c0d0f"/></svg><b>Warehouse Simulator</b></a>
-  <div class="sits" role="group" aria-label="What kind of day" id="sits"></div>
-  <div class="acts"><button class="btn tourbtn" id="tourBtn" title="A short walkthrough of how to use it"></button><button class="btn" id="setupBtn" title="Back to the start screen">New setup</button><button class="btn" id="briefBtn" title="A one-page summary with the key numbers and takeaways, to print or save as PDF">Report</button><button class="btn ic" id="fullBtn" aria-label="Full screen" title="Full screen"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M1 5V1h4M10 1h4v4M14 10v4h-4M5 14H1v-4"/></svg></button></div>
+  <div class="setbar" id="setbar"><button type="button" class="btn pri" id="setupBtn" title="Go through your setup step by step. Changing a setting restarts the day"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M2 5h6M13 5h3M2 13h3M10 13h6"/><circle cx="10.500" cy="5" r="2.200"/><circle cx="7.500" cy="13" r="2.200"/></svg>Tailor the simulation to your operation</button><p id="setSum"></p></div>
+  <div class="acts"><button class="btn tourbtn" id="tourBtn" title="A short walkthrough of how to use it"></button><button class="btn" id="briefBtn" title="A one-page summary with the key numbers and takeaways, to print or save as PDF">Report</button><button class="btn ic" id="fullBtn" aria-label="Full screen" title="Full screen"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M1 5V1h4M10 1h4v4M14 10v4h-4M5 14H1v-4"/></svg></button></div>
 </header>
-<nav class="setbar" id="setbar" aria-label="Setup"></nav>
 <div class="work" id="work">
 <div class="stagerow">
-  <aside class="drawer" id="settings" hidden aria-label="Settings">
-    <div class="dh"><h2 id="dTitle"></h2><button class="x" id="dClose" aria-label="Close settings">×</button></div>
-    <div class="db">
-    <section data-p="storage">
-      <p class="hint first">How pallets are stored. Every change replays the day straight away.</p>
-      <div class="scen" id="scen" role="radiogroup" aria-label="Storage layout"></div>
-      <div class="f" id="shareBox"><label for="share">Rows that are 3-4 deep push-back</label><output id="o-share"></output><input type="range" id="share" min="10" max="60" step="5"></div>
-      <div id="mixBox" hidden></div>
-      <p class="hint" id="shareHint"></p>
-      <div class="fit" id="fit"></div>
-      <p class="hint" id="fitHint"></p>
-    </section>
-    <section data-p="tech" hidden>
-      <div class="seg wide mode" role="group" aria-label="Mode" id="mode"><button data-m="manual" aria-pressed="true">Manual crew</button><button data-m="auto" aria-pressed="false">Automated</button></div>
-      <p class="hint" id="modeHint">People do every move. Switch to Automated to add robots; both warehouses then run the same day, so you can compare them.</p>
-      <div id="techPanel" hidden>
-      <div class="techs" id="techs"></div>
-      <p class="hint warn" id="techWarn"></p>
-      </div>
-    </section>
-    <section data-p="building" hidden>
-      <div class="f"><label for="width">Building width</label><output id="o-width"></output><input type="range" id="width" min="220" max="800" step="10"></div>
-      <div class="f"><label for="depth">Building depth</label><output id="o-depth"></output><input type="range" id="depth" min="180" max="480" step="10"></div>
-      <div class="f"><label for="clear">Clear height</label><output id="o-clear"></output><input type="range" id="clear" min="20" max="40" step="1"></div>
-      <div class="f"><label for="pitch">Level height (beam to beam)</label><output id="o-pitch"></output><input type="range" id="pitch" min="48" max="84" step="2"></div>
-      <p class="hint" id="bldHint"></p>
-      <p class="hint" id="planHint"></p>
-      <div class="btns"><button type="button" class="btn" id="planBtn" data-a="cad">Use an AutoCAD drawing</button></div>
-      <div class="f"><label for="nIn">Inbound doors</label><output id="o-nIn"></output><input type="range" id="nIn" min="1" max="14" step="1"></div>
-      <div class="f"><label for="nOut">Outbound doors</label><output id="o-nOut"></output><input type="range" id="nOut" min="1" max="20" step="1"></div>
-      <div class="f"><label for="stalls">Yard stalls</label><output id="o-stalls"></output><input type="range" id="stalls" min="0" max="20" step="1"></div>
-      <div class="f"><label for="wrappers">Stretch wrappers</label><output id="o-wrappers"></output><input type="range" id="wrappers" min="1" max="4" step="1"></div>
-      <p class="hint" id="dockHint"></p>
-    </section>
-    <section data-p="crew" hidden>
-      <div class="f"><label for="receivers">Receivers</label><output id="o-receivers"></output><input type="range" id="receivers" min="1" max="14" step="1"></div>
-      <div class="f"><label for="forklifts">Reach-truck drivers</label><output id="o-forklifts"></output><input type="range" id="forklifts" min="1" max="24" step="1"></div>
-      <div class="f"><label for="pickers">Pickers</label><output id="o-pickers"></output><input type="range" id="pickers" min="1" max="80" step="1"></div>
-      <div class="f"><label for="shippers">Shippers / loaders</label><output id="o-shippers"></output><input type="range" id="shippers" min="1" max="16" step="1"></div>
-      <p class="hint" id="crewHint"></p>
-      <div class="f"><label for="absentP">Called in sick</label><output id="o-absentP"></output><input type="range" id="absentP" min="0" max="40" step="5"></div>
-      <div class="f"><label for="newP">New hires and temps, at 75% of the pace</label><output id="o-newP"></output><input type="range" id="newP" min="0" max="60" step="5"></div>
-      <details class="more"><summary>Pace of your crew</summary>
-      <p class="hint">Against the standard work times. Type what your own reports say and the sim finds these for you.</p>
-      <button class="btn" id="matchOpen" style="margin:8px 0 10px" aria-haspopup="dialog">Match it to my warehouse</button>
-      <div class="f"><label for="paceP">Pickers</label><output id="o-paceP"></output><input type="range" id="paceP" min="50" max="150" step="1"></div>
-      <div class="f"><label for="paceF">Reach-truck drivers</label><output id="o-paceF"></output><input type="range" id="paceF" min="50" max="150" step="1"></div>
-      <div class="f"><label for="paceD">Receivers and shippers</label><output id="o-paceD"></output><input type="range" id="paceD" min="50" max="150" step="1"></div>
-      </details>
-      <h5>Reach-truck batteries</h5>
-      <div class="seg wide" role="group" aria-label="Reach-truck batteries" id="battSeg"><button data-b="lead" title="A 12-minute swap at 20% charge">Lead-acid, swapped</button><button data-b="lithium" title="Tops up during breaks and when parked">Lithium, topped up</button></div>
-      <h5>Cost</h5>
-      <div class="f"><label for="wage">Warehouse wage</label><output id="o-wage"></output><input type="range" id="wage" min="15" max="45" step="0.25"></div>
-      <p class="hint" id="laborHint"></p>
-    </section>
-    <section data-p="pick" hidden>
-      <h5>How orders are picked</h5>
-      <div class="scen" id="pickSeg" role="radiogroup" aria-label="Picking method"></div>
-      <div class="f" data-for="batch wave zone"><label for="tripMax">Most orders on one pallet</label><output id="o-tripMax"></output><input type="range" id="tripMax" min="1" max="40" step="1"></div>
-      <div class="f" data-for="zone"><label for="zones">Zones</label><output id="o-zones"></output><input type="range" id="zones" min="2" max="8" step="1"></div>
-      <div class="f" data-for="wave"><label for="waveMin">Time between waves</label><output id="o-waveMin"></output><input type="range" id="waveMin" min="15" max="240" step="15"></div>
-      <div data-for="single batch wave"><h5>Pallet jacks</h5>
-      <div class="seg wide" role="group" aria-label="Pallets per trip" id="palSeg"><button data-n="1">One pallet a trip</button><button data-n="2">Two, double-length</button></div></div>
-      <h5>Walking route</h5>
-      <div class="scen" id="routeSeg" role="radiogroup" aria-label="Walking route"></div>
-      <h5>Where products sit</h5>
-      <div class="scen" id="placeSeg" role="radiogroup" aria-label="Product placement"></div>
-      <p class="hint" id="pickHint"></p>
-    </section>
-    <section data-p="data" hidden>
-      <div class="dsrc"><p id="dataHint"></p><div class="btns"><button class="btn pri" id="ownBtn">Use your own data</button><button class="btn" id="tplS">Download (.xlsx)</button><button class="btn" id="sampleBtn" hidden>Back to the sample</button></div></div>
-      <div class="season" id="seasonBox">
-        <div class="sh"><span>Day to simulate</span><output id="o-season"></output></div>
-        <div id="dbarsWrap" hidden><div class="dbars" id="dbars" role="radiogroup" aria-label="Day to replay"></div><div class="dlab" id="dlab" aria-hidden="true"></div></div>
-        <div id="sbarsWrap"><div class="sbars" id="sbars" role="radiogroup" aria-label="Month to simulate (its average day)"></div><div class="slab" id="slab" aria-hidden="true"></div></div>
-        <div class="seg wide" role="group" aria-label="Average day or peak day" id="seasonSeg" style="margin-top:8px"><button data-s="real" hidden>Your days</button><button data-s="avg" aria-pressed="true">Average day</button><button data-s="peak" aria-pressed="false">Peak month</button></div>
-        <p class="hint" id="seasonHint"></p>
-      </div>
-      <div class="f"><label for="mult">Volume</label><output id="o-mult"></output><input type="range" id="mult" min="0.5" max="3" step="0.1"></div>
-      <div class="f" id="lpoRow"><label for="lpo">Lines per order</label><output id="o-lpo"></output><input type="range" id="lpo" min="1" max="60" step="0.5"></div>
-      <div class="f" id="backRow"><label for="backlog">Orders waiting at shift start</label><output id="o-backlog"></output><input type="range" id="backlog" min="0" max="100" step="5"></div>
-      <button class="btn" id="newday" style="margin-top:8px">Another sample day</button>
-    </section>
-    <section data-p="shift" hidden>
-      <div class="f"><label for="shiftStart">Shift start</label><input type="time" id="shiftStart" step="900"></div>
-      <div class="f"><label for="shiftEnd">Shift end</label><input type="time" id="shiftEnd" step="900"></div>
-      <div class="f"><label for="early">Overtime before the shift</label><output id="o-early"></output><input type="range" id="early" min="0" max="120" step="15"></div>
-      <div class="f"><label for="later">Outbound trucks leave later by</label><output id="o-later"></output><input type="range" id="later" min="0" max="60" step="15"></div>
-      <div class="f"><button type="button" class="btn" data-a="trucks">Change when trucks leave and come in</button></div>
-      <label class="chk"><input type="checkbox" id="breaks"> Breaks and lunch (15 · 30 · 15 min, lunch in two waves)</label>
-      <label class="chk"><input type="checkbox" id="putRule"> Put pallets away as soon as they are labeled, without waiting for the receipt to close</label>
-      <div class="f"><label for="arrSd">Truck arrival spread (± min)</label><output id="o-arrSd"></output><input type="range" id="arrSd" min="0" max="45" step="1"></div>
-      <div class="f"><label for="lateP">Trucks more than 30 min late</label><output id="o-lateP"></output><input type="range" id="lateP" min="0" max="40" step="1"></div>
-      <div class="f"><label for="maxPal">Max pallets per inbound trailer</label><output id="o-maxPal"></output><input type="range" id="maxPal" min="6" max="30" step="1"></div>
-      <details class="more"><summary>Labor standards and machine speeds</summary>
-      <div class="stdgrid" id="stdgrid"></div>
-      <button class="btn" id="stdReset" style="margin-top:10px">Reset to defaults</button>
-      </details>
-    </section>
-    </div>
-  </aside>
     <section class="floor" id="v-floor" aria-label="Live warehouse">
       <div class="cvbox" id="box"><canvas id="cv" aria-label="Live warehouse floor"></canvas><canvas id="cv3" aria-label="Live warehouse floor in 3D" hidden></canvas>
         <div class="stagebar"><div class="stagel">
@@ -414,6 +317,7 @@ html.embed,html.embed body{overflow:hidden}.embed .top,.embed .setbar,.embed .dr
         <p class="floorhint" id="floorHint">Drag to pan, scroll to zoom, click anyone to follow them</p>
         <div class="endbar" id="endbar" hidden></div>
       </div>
+      <div class="cmpst" id="cmpst" hidden></div>
       <div class="transport">
         <button class="playbtn" id="play" aria-label="Pause"></button>
         <div class="clock" id="clock" aria-label="Simulated time">07:00</div>
@@ -427,9 +331,128 @@ html.embed,html.embed body{overflow:hidden}.embed .top,.embed .setbar,.embed .dr
       <div class="tabs" role="tablist" aria-label="Dashboard" id="tabs"></div>
       <div class="live" id="v-live" role="tabpanel"><div class="verdictline" id="kpiHead"></div><div class="kpis" id="kpis"></div><div class="panels" id="panels"></div></div>
       <div class="dash" id="v-dash" role="tabpanel" hidden></div>
+      <div class="dash" id="v-auto" role="tabpanel" hidden><section class="panel"><h4>Automation</h4><p class="lead">Would robots help, and would they pay for themselves? Choose the technologies. Your manual warehouse and the automated one then run the same orders and trucks at the same time, so any difference comes from the automation.</p><h5 class="num1"><i>1</i>Choose the technologies <small>Changing them restarts the day</small></h5><div id="autoSlot"></div></section><div id="autoOut"></div></div>
     </section>
 </div>
-<div class="start" id="start" hidden role="dialog" aria-modal="true" aria-labelledby="stTitle"><div class="stbox" id="stbox"></div></div>
+<div class="start" id="start" hidden role="dialog" aria-modal="true" aria-labelledby="stTitle"><div class="stbox wiz" id="stbox">
+  <div class="sthead"><div><small id="stKick"></small><h1 id="stTitle"></h1><p class="sub" id="stSub"></p></div><button type="button" class="btn tourbtn" data-a="tour" id="stTour"></button></div>
+  <ol class="wsteps" id="wsteps"></ol>
+  <p class="wwarn" id="wwarn" role="status" hidden></p>
+  <div class="wb"><div class="wmain" id="wmain"><div id="wdyn"></div><div class="db wsec" id="settings">
+    <section data-p="data" hidden>
+      <div class="dsrc"><p id="dataHint"></p><div class="btns"><button type="button" class="btn" id="tplS">Download this data as an Excel template</button></div></div>
+      <details class="more"><summary>Try more or less volume</summary>
+      <div class="f"><label for="mult">Volume</label><output id="o-mult"></output><input type="range" id="mult" min="0.5" max="3" step="0.1"></div>
+      <div class="f" id="lpoRow"><label for="lpo">Lines per order</label><output id="o-lpo"></output><input type="range" id="lpo" min="1" max="60" step="0.5"></div>
+      <div class="f" id="backRow"><label for="backlog">Orders waiting at shift start</label><output id="o-backlog"></output><input type="range" id="backlog" min="0" max="100" step="5"></div>
+      </details>
+    </section>
+    <section data-p="building" hidden>
+      <button type="button" class="opt drop side cadopt" id="planBtn" data-a="cad"></button>
+      <h5>Size</h5><div class="fg">
+      <div class="f"><label for="width">Building width</label><output id="o-width"></output><input type="range" id="width" min="220" max="800" step="10"></div>
+      <div class="f"><label for="depth">Building depth</label><output id="o-depth"></output><input type="range" id="depth" min="180" max="480" step="10"></div>
+      <div class="f"><label for="clear">Clear height</label><output id="o-clear"></output><input type="range" id="clear" min="20" max="40" step="1"></div>
+      <div class="f"><label for="pitch">Level height (beam to beam)</label><output id="o-pitch"></output><input type="range" id="pitch" min="48" max="84" step="2"></div>
+      </div>
+      <p class="hint" id="bldHint"></p>
+      <p class="hint" id="planHint"></p>
+      <h5>Dock</h5><div class="fg">
+      <div class="f"><label for="nIn">Inbound doors</label><output id="o-nIn"></output><input type="range" id="nIn" min="1" max="14" step="1"></div>
+      <div class="f"><label for="nOut">Outbound doors</label><output id="o-nOut"></output><input type="range" id="nOut" min="1" max="20" step="1"></div>
+      <div class="f"><label for="stalls">Yard stalls</label><output id="o-stalls"></output><input type="range" id="stalls" min="0" max="20" step="1"></div>
+      <div class="f"><label for="wrappers">Stretch wrappers</label><output id="o-wrappers"></output><input type="range" id="wrappers" min="1" max="4" step="1"></div>
+      </div>
+      <p class="hint" id="dockHint"></p>
+    </section>
+    <section data-p="storage" hidden>
+      <div class="scen" id="scen" role="radiogroup" aria-label="Storage layout"></div>
+      <div class="f" id="shareBox"><label for="share">Rows that are 3-4 deep push-back</label><output id="o-share"></output><input type="range" id="share" min="10" max="60" step="5"></div>
+      <div id="mixBox" hidden></div>
+      <p class="hint" id="shareHint"></p>
+      <div class="fit" id="fit"></div>
+      <p class="hint" id="fitHint"></p>
+    </section>
+    <section data-p="crew" hidden>
+      <div class="fg">
+      <div class="f"><label for="receivers">Receivers</label><output id="o-receivers"></output><input type="range" id="receivers" min="1" max="14" step="1"></div>
+      <div class="f"><label for="forklifts">Reach-truck drivers</label><output id="o-forklifts"></output><input type="range" id="forklifts" min="1" max="24" step="1"></div>
+      <div class="f"><label for="pickers">Pickers</label><output id="o-pickers"></output><input type="range" id="pickers" min="1" max="80" step="1"></div>
+      <div class="f"><label for="shippers">Shippers / loaders</label><output id="o-shippers"></output><input type="range" id="shippers" min="1" max="16" step="1"></div>
+      </div>
+      <p class="hint" id="crewHint"></p>
+      <details class="more"><summary>Sick calls, new hires, batteries and wages</summary><div class="fg">
+      <div class="f"><label for="absentP">Called in sick</label><output id="o-absentP"></output><input type="range" id="absentP" min="0" max="40" step="5"></div>
+      <div class="f"><label for="newP">New hires and temps, at 75% of the pace</label><output id="o-newP"></output><input type="range" id="newP" min="0" max="60" step="5"></div>
+      </div>
+      <h5>Reach-truck batteries</h5>
+      <div class="seg wide" role="group" aria-label="Reach-truck batteries" id="battSeg"><button data-b="lead" title="A 12-minute swap at 20% charge">Lead-acid, swapped</button><button data-b="lithium" title="Tops up during breaks and when parked">Lithium, topped up</button></div>
+      <h5>Cost</h5>
+      <div class="f"><label for="wage">Warehouse wage</label><output id="o-wage"></output><input type="range" id="wage" min="15" max="45" step="0.25"></div>
+      <p class="hint" id="laborHint"></p>
+      </details>
+      <details class="more"><summary>Pace of your crew</summary>
+      <p class="hint">Against the standard work times. Type what your own reports say and the sim finds these for you.</p>
+      <button class="btn" id="matchOpen" style="margin:8px 0 10px" aria-haspopup="dialog">Match it to my warehouse</button>
+      <div class="f"><label for="paceP">Pickers</label><output id="o-paceP"></output><input type="range" id="paceP" min="50" max="150" step="1"></div>
+      <div class="f"><label for="paceF">Reach-truck drivers</label><output id="o-paceF"></output><input type="range" id="paceF" min="50" max="150" step="1"></div>
+      <div class="f"><label for="paceD">Receivers and shippers</label><output id="o-paceD"></output><input type="range" id="paceD" min="50" max="150" step="1"></div>
+      </details>
+    </section>
+    <section data-p="pick" hidden>
+      <h5>How orders are picked</h5>
+      <div class="scen" id="pickSeg" role="radiogroup" aria-label="Picking method"></div>
+      <div class="f" data-for="batch wave zone"><label for="tripMax">Most orders on one pallet</label><output id="o-tripMax"></output><input type="range" id="tripMax" min="1" max="40" step="1"></div>
+      <div class="f" data-for="zone"><label for="zones">Zones</label><output id="o-zones"></output><input type="range" id="zones" min="2" max="8" step="1"></div>
+      <div class="f" data-for="wave"><label for="waveMin">Time between waves</label><output id="o-waveMin"></output><input type="range" id="waveMin" min="15" max="240" step="15"></div>
+      <div data-for="single batch wave"><h5>Pallet jacks</h5>
+      <div class="seg wide" role="group" aria-label="Pallets per trip" id="palSeg"><button data-n="1">One pallet a trip</button><button data-n="2">Two, double-length</button></div></div>
+      <h5>Walking route</h5>
+      <div class="scen" id="routeSeg" role="radiogroup" aria-label="Walking route"></div>
+      <h5>Where products sit</h5>
+      <div class="scen" id="placeSeg" role="radiogroup" aria-label="Product placement"></div>
+      <p class="hint" id="pickHint"></p>
+    </section>
+    <section data-p="tech" hidden><div id="autoHome"><div id="autoPick">
+      <div class="auts" id="auts" role="radiogroup" aria-label="Automation"></div>
+      <p class="hint" id="modeHint"></p>
+      <div id="techPanel" hidden><h5>Technologies, and how many of each</h5><div class="techs" id="techs"></div><p class="hint warn" id="techWarn"></p></div>
+    </div></div></section>
+    <section data-p="shift" hidden>
+      <h5>Kind of day</h5>
+      <div class="sits" role="group" aria-label="Kind of day" id="sits"></div><p class="hint" id="sitSub"></p>
+      <div class="season" id="seasonBox">
+        <div class="sh"><span>Day to simulate</span><output id="o-season"></output></div>
+        <div id="dbarsWrap" hidden><div class="dbars" id="dbars" role="radiogroup" aria-label="Day to replay"></div><div class="dlab" id="dlab" aria-hidden="true"></div></div>
+        <div id="sbarsWrap"><div class="sbars" id="sbars" role="radiogroup" aria-label="Month to simulate (its average day)"></div><div class="slab" id="slab" aria-hidden="true"></div></div>
+        <div class="seg wide" role="group" aria-label="Average day or peak day" id="seasonSeg" style="margin-top:8px"><button data-s="real" hidden>Your days</button><button data-s="avg" aria-pressed="true">Average day</button><button data-s="peak" aria-pressed="false">Peak month</button></div>
+        <p class="hint" id="seasonHint"></p>
+      </div>
+      <button class="btn" id="newday" style="margin-top:8px">Another sample day</button>
+      <h5>Shift</h5><div class="fg">
+      <div class="f"><label for="shiftStart">Shift start</label><input type="time" id="shiftStart" step="900"></div>
+      <div class="f"><label for="shiftEnd">Shift end</label><input type="time" id="shiftEnd" step="900"></div>
+      <div class="f"><label for="early">Overtime before the shift</label><output id="o-early"></output><input type="range" id="early" min="0" max="120" step="15"></div>
+      <div class="f"><label for="later">Outbound trucks leave later by</label><output id="o-later"></output><input type="range" id="later" min="0" max="60" step="15"></div>
+      </div>
+      <div class="f"><button type="button" class="btn" data-a="trucks">Change when trucks leave and come in</button></div>
+      <details class="more"><summary>Breaks, putaway and late trucks</summary>
+      <label class="chk"><input type="checkbox" id="breaks"> Breaks and lunch (15 · 30 · 15 min, lunch in two waves)</label>
+      <label class="chk"><input type="checkbox" id="putRule"> Put pallets away as soon as they are labeled, without waiting for the receipt to close</label>
+      <div class="f"><label for="arrSd">Truck arrival spread (± min)</label><output id="o-arrSd"></output><input type="range" id="arrSd" min="0" max="45" step="1"></div>
+      <div class="f"><label for="lateP">Trucks more than 30 min late</label><output id="o-lateP"></output><input type="range" id="lateP" min="0" max="40" step="1"></div>
+      <div class="f"><label for="maxPal">Max pallets per inbound trailer</label><output id="o-maxPal"></output><input type="range" id="maxPal" min="6" max="30" step="1"></div>
+      </details>
+      <details class="more"><summary>Labor standards and machine speeds</summary>
+      <div class="stdgrid" id="stdgrid"></div>
+      <button class="btn" id="stdReset" style="margin-top:10px">Reset to defaults</button>
+      </details>
+    </section>
+  </div></div>
+  <aside class="wside" aria-label="Your warehouse so far"><canvas id="wcv" aria-hidden="true"></canvas><dl id="wsum"></dl></aside></div>
+  <div class="stfoot" id="wfoot"></div>
+</div></div>
+<div class="note1" id="note1" role="status" hidden></div>
 <div class="start" id="cadBox" hidden role="dialog" aria-modal="true" aria-labelledby="cbTitle"><div class="stbox cad" id="cbox"></div><input type="file" id="cadFile" accept=".dxf,.dwg" hidden></div>
 <div class="start" id="dataBox" hidden role="dialog" aria-modal="true" aria-labelledby="dbTitle"><div class="stbox" id="dbox"></div></div>
 <div class="start" id="realBox" hidden role="dialog" aria-modal="true" aria-labelledby="rbTitle"><div class="stbox real" id="rbox"></div></div>
@@ -524,6 +547,7 @@ function restart(newSeed) {
   app.endShown = false; $('#endbar').hidden = true; app.sel = null; rend.key = '';
   buildMarkers(); renderFit(); renderSeason(); renderLegend(); updateCard(); fitView(true);
   renderSetbar(); if (app.tab === 'live') renderLive(); else renderDash(true);
+  if (app.starting) renderStart(); vsSync();
 }
 // cranes for the stock (10% spare) and for the moves an hour (25% spare), within what fits the building
 // pick cells for the peak month's lines an hour at 85% busy: about 80 lines an hour at a station with a picker, 105 with a robot arm
@@ -545,7 +569,11 @@ const LAYOUT_KEYS = ['scenario', 'rowsS', 'rowsD', 'deepShare', 'width', 'depth'
 function saveLayout() { if (EMBED) return; try { localStorage.setItem('whs.layout', JSON.stringify({ v: 2, ...Object.fromEntries(LAYOUT_KEYS.map(k => [k, setOut()[k]])), nLanes: nLanes(), at: Date.now() })); } catch (e) {} }
 // for files and other tools, a drawing's racks are the number of rows of each kind
 const setOut = () => app.set.scenario === 'plan' ? { ...app.set, scenario: 'rows' } : app.set;
-const replay = (tech = true) => { saveLayout(); clearTimeout(restartT); restartT = setTimeout(() => { restart(false); if (tech) renderTech(); }, 120); };
+const replay = (tech = true) => { saveLayout(); clearTimeout(restartT); restartT = setTimeout(() => { restartT = 0; restartNow(tech); }, 120); };
+// a setting was changed: the same day starts over, and the page says so
+function restartNow(tech = true) { const t = app.man ? cur().t : 0; restart(false); if (tech) renderTech(); noteRestart(t); }
+let noteT = 0;
+function noteRestart(t) { if (app.starting || EMBED || t < 600) return; const n = $('#note1'); n.textContent = `You changed a setting, so the day restarted at ${hhmm(app.plan.shift.start / 60)}.`; n.hidden = false; clearTimeout(noteT); noteT = setTimeout(() => { n.hidden = true; }, 5000); }
 
 /* ================= step 1: storage layout ================= */
 function scenSvg(k) {
@@ -624,9 +652,10 @@ function renderScen() {
   const sc = app.set.scenario, box = $('#shareBox');
   box.hidden = sc !== 'dense'; $('#share').value = app.set.deepShare; $('#o-share').textContent = app.set.deepShare + '%';
   $('#mixBox').hidden = sc !== 'rows'; $('#mixBox').innerHTML = sc === 'rows' ? mixHtml('mx') : '';
-  for (const k of ['width', 'depth']) $('#' + k).disabled = sc === 'plan'; $('#planHint').innerHTML = sc === 'plan' ? `The building and its racks come from <b>${esc(app.set.plan.name)}</b>. To try another size, choose another layout under Storage.` : ''; $('#planBtn').textContent = app.set.plan ? 'Change the drawing' : 'Use an AutoCAD drawing';
+  for (const k of ['width', 'depth']) $('#' + k).disabled = sc === 'plan'; $('#planHint').innerHTML = sc === 'plan' ? `The building and its racks come from <b>${esc(app.set.plan.name)}</b>. To try another size, choose another layout under Storage.` : ''; renderCadBtn();
   $('#shareHint').innerHTML = sc === 'plan' ? `${cap(planWords(app.set.plan))}, as drawn in ${esc(app.set.plan.name)}.` : sc === 'rows' ? 'Double-deep rows sit on the receiving side, single-deep rows near shipping.' : sc === 'dense' ? 'Push-back lanes hold one SKU each, last in first out. The rest are double-deep, plus a few single-deep rows for the fastest movers.' : '';
 }
+function renderCadBtn() { const b = $('#planBtn'), u = app.cad && app.cad.used; b.classList.toggle('has', !!(app.set.plan || u)); b.innerHTML = `${CADIC}<b>${u ? esc(u.name) : app.set.plan ? esc(app.set.plan.name) : 'Start from your AutoCAD drawing'}</b><span>${u ? `${u.say}. Click to look again or change it` : 'A DXF of the floor plan fills in the building, dock doors and racks. Or set them yourself below'}</span>`; }
 function renderFit() {
   const G = app.Gm, st = G.stats, s = app.man, stock = s.resNeed, full = st.reserve ? stock / st.reserve : 0;
   const types = [['S', 'single'], ['D', 'double'], ['T', '3-deep'], ['Q', '4-deep']].filter(([t]) => st['rows' + t]).map(([t, n]) => `${st['rows' + t]} ${n}`).join(' · ');
@@ -670,7 +699,7 @@ function fleetRow(k) {
   return '';
 }
 function renderTech() {
-  const panel = $('#techPanel'); panel.hidden = app.mode !== 'auto';
+  const panel = $('#techPanel'); panel.hidden = app.mode !== 'auto'; renderAuts();
   if (app.mode !== 'auto') return;
   $('#techs').innerHTML = TECHS.map(T => {
     const st = techState(T.k), on = app.tech[T.k] && !st.dis;
@@ -725,6 +754,10 @@ for (const k of Object.keys(SL)) {
   const el = $('#' + k); if (!el) continue;
   el.addEventListener('input', () => { app.set[k] = +el.value; touch(k); $('#o-' + k).textContent = SL[k](el.value); if (['width', 'depth', 'clear', 'nIn', 'nOut', 'mult'].includes(k)) renderScen(); replay(); setTimeout(renderHints, 200); });
 }
+for (const k of ['nIn', 'nOut', 'stalls', 'wrappers', 'receivers', 'forklifts', 'pickers', 'shippers']) {
+  const f = $('#' + k).closest('.f'), o = $('#o-' + k), name = f.querySelector('label').textContent, b = d => Object.assign(document.createElement('button'), { type: 'button', className: 'nb', textContent: d < 0 ? '−' : '+', ariaLabel: `${name}: one ${d < 0 ? 'less' : 'more'}`, onclick: () => { const el = $('#' + k); el.value = +el.value + d; el.dispatchEvent(new Event('input', { bubbles: true })); } });
+  f.classList.add('num'); o.before(b(-1)); o.after(b(1));
+}
 for (const k of ['shiftStart', 'shiftEnd']) $('#' + k).addEventListener('change', e => { const v = U.time(e.target.value); if (v == null) return; app.set[k] = v; if (app.set.shiftEnd - app.set.shiftStart < 240) { app.set.shiftEnd = app.set.shiftStart + 480; $('#shiftEnd').value = hhmm(app.set.shiftEnd); } replay(); });
 $('#putRule').addEventListener('change', e => { app.set.putRule = e.target.checked ? 'pallet' : 'receipt'; replay(); });
 
@@ -775,7 +808,7 @@ function renderPick() {
   }
   $$('#settings [data-for]').forEach(x => { x.hidden = !x.dataset.for.split(' ').includes(app.set.pickMethod); });
   $$('#palSeg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === app.set.palTrip)); $$('#battSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.b === app.set.battery));
-  $('#pickHint').textContent = app.mode === 'auto' && asrsOn() ? 'These run the manual baseline. The crane and robot run picks from its own cells.' : 'Click a picker on the floor to see the rest of the route and the stops left.';
+  $('#pickHint').textContent = app.mode === 'auto' && asrsOn() ? 'These run the manual baseline. The crane and robot run picks from its own cells.' : 'Once the day runs, click a picker on the floor to see the rest of the route.';
 }
 for (const [set, id] of [['pickMethod', 'pickSeg'], ['route', 'routeSeg'], ['placement', 'placeSeg']]) {
   const put = k => { if (!k || app.set[set] === k) return; app.set[set] = k; touch(set); renderPick(); replay(); };
@@ -827,10 +860,9 @@ function renderDataHint() {
   const d = app.data, n = d.skus.length, c = d.skus.reduce((a, s) => a + s.d, 0), l = d.skus.reduce((a, s) => a + s.l, 0), D = d.orders && d.orders.days;
   const nm = d.monthly && d.monthly.length >= 3 ? d.monthly.length : 0;
   $('#dataHint').innerHTML = `<b>${isSample() ? 'Sample: a consumer-goods distributor' : esc(d.name)}</b><br>${fmt(n)} products, ${fmt(c)} cases and ${fmt(l)} order lines on an average day, ${fmt(stockPallets(1))} pallets in stock, ${d.carriers.length} departures, ${D ? `${D.length} day${D.length > 1 ? 's' : ''} of orders, ` : ''}${nm ? `${nm} months of history` : 'no monthly history'}.`;
-  $('#ownBtn').textContent = isSample() ? 'Use your own data' : 'Change the data'; $('#sampleBtn').hidden = isSample() && !D;
 }
 $('#newday').addEventListener('click', () => { restart(true); });
-$('#tplS').addEventListener('click', downloadTemplate); $('#ownBtn').addEventListener('click', () => openData()); document.addEventListener('click', e => { if (e.target.closest('[data-a=trucks]')) openData('trucks'); }); $('#sampleBtn').addEventListener('click', () => setSrc('sample'));
+$('#tplS').addEventListener('click', downloadTemplate); document.addEventListener('click', e => { if (e.target.closest('[data-a=trucks]')) openData('trucks'); });
 
 /* ---- the "your data" window: drop a file, see what it needs, see what was understood ---- */
 const NEEDS = [
@@ -911,7 +943,7 @@ function renderData() {
     <div class="stfoot"><p>${mine || D ? `Running on <b>${mine ? esc(d.name) : 'four weeks of sample orders'}</b>` : 'Running on the <b>sample distributor</b>'}</p>${mine || D ? '<button class="btn go" data-a="sample">Back to the sample</button>' : ''}<button class="btn pri go" data-a="done">${mine || D ? 'Use this data' : 'Close'}</button></div>`;
 }
 function openData(side) { app.trk = null; dataBack = document.activeElement; if (!app.starting) { app.dataPlay = app.playing; setPlay(false); } renderData(); $('#dataBox').hidden = false; $('#dataBox').scrollTop = 0; $('#dbox .drop').focus({ preventScroll: true }); if (side === 'trucks') openTrk(); }
-function closeData() { $('#dataBox').hidden = true; if (app.starting) renderStart(); else if (app.dataPlay) setPlay(true); if (dataBack && dataBack.isConnected) dataBack.focus({ preventScroll: true }); else if (app.starting) $('#stbox [data-k=mine]').focus({ preventScroll: true }); }
+function closeData() { $('#dataBox').hidden = true; if (app.starting) renderStart(); else if (app.dataPlay) setPlay(true); if (dataBack && dataBack.isConnected) dataBack.focus({ preventScroll: true }); else if (app.starting) $('#wfoot .pri').focus({ preventScroll: true }); }
 function sampleHistory() {
   const d = SD.sampleData(); d.orders = LAB.history(d, { ...SD.DEFAULTS }, 20, SD.SAMPLE_SEED); app.data = d; app.src = 'sample'; startReal(); fileMsg.innerHTML = '<p class="vr-head ok">Four weeks of sample orders are loaded. Close this and pick any day under Orders and data.</p>';
 }
@@ -1037,7 +1069,7 @@ $('#file').addEventListener('change', e => { const f = e.target.files[0]; if (f)
 app.cad = {}; let cadBack = null; const isDrawing = f => /\.(dxf|dwg|dwt|dws)$/i.test(f.name), CADIC = '<svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 26V9l11-5 11 5v17zM9 26V14M15 26V14M21 26V14"/></svg>';
 const ROLES = [['wall', 'Walls'], ['rack', 'Racks'], ['door', 'Dock doors'], ['skip', 'Leave out']], CADC = { wall: '#ecebe8', rack: '#4b92f1', in: '#9085e9', out: '#3fb68b' };
 function openCad() { cadBack = document.activeElement; if (!app.starting) { app.dataPlay = app.playing; setPlay(false); } renderCad(); $('#cadBox').hidden = false; drawCad(); const b = $('#cbox .drop') || $('#cbox [data-a=use]'); if (b) b.focus({ preventScroll: true }); }
-function closeCad() { $('#cadBox').hidden = true; if (app.starting) renderStart(); else if (app.dataPlay) setPlay(true); if (cadBack && cadBack.isConnected) cadBack.focus({ preventScroll: true }); else if (app.starting) $('#stbox [data-a=cad]').focus({ preventScroll: true }); }
+function closeCad() { $('#cadBox').hidden = true; if (app.starting) renderStart(); else if (app.dataPlay) setPlay(true); if (cadBack && cadBack.isConnected) cadBack.focus({ preventScroll: true }); else if (app.starting) $('#wfoot .pri').focus({ preventScroll: true }); }
 async function loadCad(f) {
   if ($('#cadBox').hidden) openCad(); const K = app.cad = { used: app.cad.used, name: f.name.slice(0, 80), busy: true, how: {} }; renderCad(); await new Promise(r => setTimeout(r, 40));
   try { if (f.size > 120e6) throw new CAD.CadError('big', `This file is ${Math.round(f.size / 1e6)} MB.`, 'Save only the floor plan: type WBLOCK in AutoCAD, pick the building, and save it as DXF.'); K.dr = CAD.read(f.text0 || await f.arrayBuffer()); } catch (e) { K.err = e instanceof CAD.CadError ? e : { message: 'This file could not be read.', fix: 'Save it again as an ASCII DXF and try once more.' }; if (!(e instanceof CAD.CadError)) console.error(e); }
@@ -1092,13 +1124,20 @@ $('#cadBox').addEventListener('change', e => {
 });
 
 /* ================= mode, transport, tabs ================= */
-function setMode(m) {
-  app.mode = m; $$('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
-  $('#show').hidden = m !== 'auto'; app.show = 'auto'; $$('#show button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === 'auto'));
-  $('#modeHint').textContent = m === 'auto' ? 'Pick the technologies. The automated warehouse runs the same day next to your manual one; switch between them on the stage.' : 'People do every move. Switch to Automated to add robots; both warehouses then run the same day, so you can compare them.';
-  restart(false); renderTech(); renderCrewHint();
-}
-$('#mode').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.m !== app.mode) setMode(b.dataset.m); });
+// how far the automation goes; each technology can still be switched on and off by itself
+const AUTS = [
+  { k: 'none', name: 'No automation', sub: 'People do every move' },
+  { k: 'robots', name: 'Crew with robots', sub: 'Mobile robots, driverless trucks and pick-to-light help the crew', tech: { asrs: false, arms: false, af: true, amr: true, ptl: true } },
+  { k: 'stations', name: 'Crane storage', sub: 'Cranes bring the pallets to people at pick stations', tech: { asrs: true, arms: false, af: true, amr: true, ptl: true } },
+  { k: 'arms', name: 'Fully automated', sub: 'Crane storage and robot arms that build the order pallets', tech: { asrs: true, arms: true, af: true, amr: true } },
+];
+const autoOf = (mode, t) => mode !== 'auto' ? 'none' : t.arms ? 'arms' : t.asrs ? 'stations' : 'robots';
+function renderAuts() { const on = autoOf(app.mode, app.tech); $('#auts').innerHTML = AUTS.map(a => `<button type="button" class="opt" role="radio" aria-checked="${a.k === on}" aria-pressed="${a.k === on}" data-au="${a.k}"><b>${a.name}</b><span>${a.sub}</span></button>`).join(''); $('#modeHint').textContent = app.mode === 'auto' ? 'The crew you set runs the same day without automation next to it, so you can see what the technology changes.' : ''; }
+$('#auts').addEventListener('click', e => { const b = e.target.closest('button'), a = b && AUTS.find(x => x.k === b.dataset.au); if (!a || a.k === autoOf(app.mode, app.tech)) return; const t = cur().t; if (a.tech) Object.assign(app.tech, a.tech); app.basis = 'day'; setMode(a.tech ? 'auto' : 'manual'); noteRestart(t); if (!app.starting) setPlay(true); $(`#auts [data-au=${a.k}]`).focus({ preventScroll: true }); });
+function showSeg() { $('#show').hidden = app.mode !== 'auto'; $$('#show button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === app.show)); }
+function setMode(m) { app.mode = m; app.show = 'auto'; showSeg(); restart(false); renderTech(); renderCrewHint(); }
+// the same controls serve the setup and the Automation tab: they move to where they are needed
+function placeTech() { const to = $(app.tab === 'auto' && !app.starting ? '#autoSlot' : '#autoHome'), P = $('#autoPick'); if (P.parentElement !== to) to.appendChild(P); }
 $('#show').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; app.show = b.dataset.v; $$('#show button').forEach(x => x.setAttribute('aria-pressed', x === b)); rend.key = ''; app.sel = null; renderLegend(); updateCard(); fitView(true); });
 $('#view').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; app.view = b.dataset.v; $$('#view button').forEach(x => x.setAttribute('aria-pressed', x === b)); rend.key = ''; });
 $('#spd').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; app.speed = +b.dataset.s; $$('#spd button').forEach(x => x.setAttribute('aria-pressed', x === b)); });
@@ -1109,7 +1148,7 @@ $('#restart').addEventListener('click', () => { restart(false); setPlay(true); }
 $('#skip').addEventListener('click', () => skipToEnd());
 function skipToEnd(then) {
   if (app.skipping) return; app.skipping = true; $('#skip').disabled = true; $('#skip').textContent = 'Running…';
-  const sims = [app.man, app.auto].filter(Boolean), LEN = app.plan.shift.len;
+  const sims = [app.man, app.auto, vsOn() && vs.s].filter(Boolean), LEN = app.plan.shift.len;
   const chunk = () => {
     const t0 = performance.now();
     while (performance.now() - t0 < 40 && sims.some(s => !s.ended)) for (const s of sims) if (!s.ended) stepSim(s, 0.5);
@@ -1917,7 +1956,7 @@ function simBrief() {
   if (Y && mxB > mnB) tk.push(`<b>Staff a core of ${mnB} and flex ${mxB - mnB} more.</b> The busiest month ships ${xx(Z.peakOut.iOut / Math.min(...Z.months.map(x => x.iOut)))} the slowest; temps or overtime cover the swing more cheaply than a peak crew all year.`);
   if (R) tk.push(`<b>Automation:</b> ${plain(insight(R))}`);
   else if (m.late) tk.push(`<b>${fmt(m.late)} orders missed their truck</b> on the ${dayLabel}: add pickers or shippers, or release orders earlier.`);
-  // the what-ifs from the Improve tab, when they were run on this setup and these days
+  // the options from the Find the best setup tab, when they were run on this setup and these days
   const X = app.road && !app.road.on && app.road.all && app.road.key === roadKey() ? app.road : null;
   if (X) {
     const T = stepOf('today').r, r = stepOf('need').r, d = T.cost - r.cost;
@@ -1958,7 +1997,7 @@ function whatItTakes(X) {
   if (a.placement !== b.placement) ch.push(b.placement === 'smart' ? 'products moved to better pick faces' : `products placed ${placeName(b.placement).toLowerCase()}`);
   const rows = STEPS.map(([k, name], i) => {
     const S = stepOf(k), r = S && S.r; if (!r) return null; const d = r.cost - T.cost;
-    return [i && k !== 'need' ? `What if: ${name.toLowerCase()}` : name, esc(stepName(k, S)), { v: pc1(r.onTime), cls: r.onTime >= X.target - 1e-9 ? 'good' : 'bad' }, Math.round(r.people), money0(r.cost), i ? `${d < 0 ? '−' : '+'}$${fmt(Math.abs(d))}` : ''];
+    return [name, esc(stepName(k, S)), { v: pc1(r.onTime), cls: r.onTime >= X.target - 1e-9 ? 'good' : 'bad' }, Math.round(r.people), money0(r.cost), i ? `${d < 0 ? '−' : '+'}$${fmt(Math.abs(d))}` : ''];
   }).filter(Boolean);
   return BRIEF.table([['Setup'], ['How'], ['On time', 'r'], ['People', 'r'], ['Cost a day', 'r'], ['Against today', 'r']], rows, rows.length - 1) + `<p>${ch.length ? `What changes: ${ch.join('; ')}. ` : ''}Every setup ran the same ${X.ks.length} days with the smallest crew that reaches the goal; today's is shown as it is.</p>`;
 }
@@ -2081,7 +2120,7 @@ function changes(a, b) {
 const short = L => L.length ? L.slice(0, 4).map(([l, x, y]) => ({ Picking: `${y} picking`, 'Walking route': / path$/.test(y) ? y + ' walking' : y + ' route', 'Truck batteries': y + ' batteries', Storage: y === 'Your drawing' ? 'Racks as in your drawing' : y === 'Your own mix' ? 'Your own mix of racks' : y + ' racks', 'Product placement': 'Products ' + y.toLowerCase(), 'Work done by': y })[l] || `${l} ${x} → ${y}`).join(', ') + (L.length > 4 ? ` and ${L.length - 4} more` : '') : 'The same choices as now';
 
 /* ---------- compare: the same days, setup by setup ---------- */
-app.nDays = 5; app.setups = []; app.cmpRes = new Map(); let setupId = 0;
+app.nDays = 0; app.setups = []; app.cmpRes = new Map(); let setupId = 0;
 // a setup kept in the browser is rebuilt field by field: only what is known, numbers as numbers within their limits, choices from their lists
 const FLEET = { cranes: [0, 40], height: [30, 100], cells: [1, 40], afs: [1, 40], amrs: [0, 60], autoForks: [1, 40] };
 function readSetup(st) {
@@ -2090,13 +2129,49 @@ function readSetup(st) {
   const fleet = Object.fromEntries(Object.entries(FLEET).map(([k, [lo, hi]]) => [k, num(F[k], lo, hi, now.fleet[k])])); for (const k of ['amrsSet', 'cellsSet']) if (F[k] === true) fleet[k] = true;
   return { set, mode: from.mode === 'auto' ? 'auto' : 'manual', tech: Object.fromEntries(Object.keys(now.tech).map(k => [k, T[k] === true])), fleet };
 }
-try { const d = JSON.parse(localStorage.getItem('whs.setups') || '[]'); if (Array.isArray(d)) app.setups = d.filter(x => x && x.st && x.st.set).slice(0, 4).map(x => ({ id: ++setupId, name: String(x.name).slice(0, 40), st: readSetup(x.st) })); } catch (e) {}
-const saveSetups = () => { try { localStorage.setItem('whs.setups', JSON.stringify(app.setups.map(({ name, st }) => ({ name, st })))); } catch (e) {} };
+try { const d = JSON.parse(localStorage.getItem('whs.setups') || '[]'); if (Array.isArray(d)) app.setups = d.filter(x => x && x.st && x.st.set).slice(0, 4).map(x => ({ id: ++setupId, name: String(x.name).slice(0, 40), named: x.named === true, st: readSetup(x.st) })); } catch (e) {}
+const saveSetups = () => { try { localStorage.setItem('whs.setups', JSON.stringify(app.setups.map(({ name, st, named }) => ({ name, st, named })))); } catch (e) {} };
+/* the changed side of the Compare tab: a second day that runs by the same clock as the floor */
+const vs = { job: () => JSON.parse(JSON.stringify(jobFor(vsSetup().st))), id: 0, s: null, key: '', man: null, W: null, n: 0 };
+const vsL = () => app.auto || app.man, vsSetup = () => app.setups.find(x => x.id === vs.id), vsAt = s => s.plan.shift.start + s.t, vsOn = () => app.tab === 'cmp' && !!vs.s;
+const vsBehind = () => vsOn() && !vs.s.ended && vsAt(vsL()) - vsAt(vs.s) > 30;
+function vsCatch(ms) { const t0 = performance.now(), to = vsAt(vsL()); while (!vs.s.ended && vsAt(vs.s) < to && performance.now() - t0 < ms) stepSim(vs.s, 0.5); }
+function vsSync() {   // another setup, or another day on the floor: the changed side starts over and replays up to the time on the clock
+  const tab = app.tab === 'cmp'; if (tab && !vsSetup() && app.setups.length) vs.id = app.setups[app.setups.length - 1].id; const x = vsSetup();
+  if (!x) { vs.s = null; vs.key = ''; } else if (tab) { const job = jobFor(x.st), key = JSON.stringify([job, dataKey()]); if (key !== vs.key || vs.man !== app.man || !vs.s) { vs.s = LAB.build(LAB.onDays(JSON.parse(JSON.stringify(job)), [0])[0], app.data); vs.key = key; vs.man = app.man; vs.W = null; } }
+  const on = vsOn(); $('#box').hidden = on; $('#cmpst').hidden = !on; if (!on) { vs.W = null; return; }
+  if (!vs.W || vs.W[0].s !== vsL()) { $('#cmpst').innerHTML = ['Your setup now', ''].map((h, i) => `<section><div class="vsh"><div><h3>${h}</h3><p></p></div><div class="vsn ok"><b>0</b><span>left on time</span></div><div class="vsn"><b>0</b><span>missed their truck</span></div></div><div class="vsc"><canvas aria-hidden="true"></canvas>${i ? '<div class="vsw" hidden></div>' : ''}</div></section>`).join(''); vs.W = $$('#cmpst section').map((el, i) => Object.assign(newSide(el.querySelector('canvas'), i ? vs.s : vsL()), { el })); }
+  vsUi();
+}
+function vsNumbers(s) {
+  const D = OPS.departures(s), gone = D.filter(d => d.left), miss = gone.reduce((a, d) => a + d.missed, 0), b = s.auto ? null : busiestOf(s), walk = s.agents.filter(a => a.role === 'picker').reduce((a, x) => a + (x.stats ? x.stats.travel : 0), 0) / 5280;
+  return { ok: gone.reduce((a, d) => a + d.orders - d.missed, 0), miss, risk: s.ended ? 0 : OPS.atRisk(D), lines: E.summary(s).lines, miles: walk, people: E.crew(s).filter(c => c.human).reduce((a, c) => a + c.n, 0), busy: b };
+}
+function vsUi() {
+  const x = vsSetup(); if (!vsOn() || !vs.W || !x) return; const [A, B] = vs.W, late = vsBehind(), a = vsNumbers(A.s), b = vsNumbers(B.s), set = (e, t) => { if (e.textContent !== t) e.textContent = t; };
+  for (const [w, n, name, how] of [[A, a, 'Your setup now', 'What runs in the Live tab'], [B, b, x.name, short(changes(jobNow(), jobFor(x.st)))]]) { set(w.el.querySelector('h3'), name); set(w.el.querySelector('p'), how); const [ok, no] = w.el.querySelectorAll('.vsn b'); set(ok, fmt(n.ok)); set(no, fmt(n.miss)); no.className = n.miss ? 'bad' : ''; }
+  const W = B.el.querySelector('.vsw'); W.hidden = !late; if (late) set(W, `Replaying the same day with this change: ${B.s.clock(B.s.t)} of ${A.s.clock(A.s.t)}`);
+  const box = $('#vsNow'); if (!box) return; if (late) { put(box, '<p class="vssay">The changed side is catching up with the clock.</p>'); return; }
+  const end = A.s.ended && B.s.ended, d = b.ok - a.ok, m = b.miss - a.miss, r = b.risk - a.risk, sg = (v, dec = 0) => Math.abs(v) < (dec ? 0.05 : 0.5) ? 'same' : `${v > 0 ? '+' : '−'}${dec ? Math.abs(v).toFixed(dec) : fmt(Math.abs(v))}`, cls = (v, up) => Math.abs(v) < 0.05 || !up ? '' : v * up > 0 ? 'good' : 'bad';
+  const row = (l, p, q, v, up, dec) => `<tr><td>${l}</td><td class="r">${dec ? p.toFixed(dec) : fmt(p)}</td><td class="r"><b>${dec ? q.toFixed(dec) : fmt(q)}</b></td><td class="r ${cls(v, up)}">${sg(v, dec)}</td></tr>`, pb = n => n.busy ? `${esc(n.busy.name)}, ${pct(n.busy.u)}` : 'machines';
+  const word = m ? `the change ${end ? 'leaves' : 'has left'} <b>${fmt(Math.abs(m))} ${m < 0 ? 'fewer' : 'more'}</b> order${Math.abs(m) === 1 ? '' : 's'} behind` : r ? `both are level so far, but the change has <b>${fmt(Math.abs(r))} ${r < 0 ? 'fewer' : 'more'}</b> order${Math.abs(r) === 1 ? '' : 's'} at risk` : end ? 'both ship the same number of orders on time' : 'there is no difference in late orders yet';
+  put(box, `<p class="vssay">${end ? '<b>End of the day:</b>' : `<b>At ${A.s.clock(A.s.t)}:</b>`} ${word}.</p><table><thead><tr><th></th><th class="r">Now</th><th class="r">With the change</th><th class="r">Difference</th></tr></thead><tbody>${row('Orders that left on time', a.ok, b.ok, d, 1)}${row('Orders that missed their truck', a.miss, b.miss, m, -1)}${row('Orders at risk at this pace', a.risk, b.risk, r, -1)}${row('Lines picked', a.lines, b.lines, b.lines - a.lines, 1)}${row('Miles walked by pickers', a.miles, b.miles, b.miles - a.miles, -1, 1)}${row('People on the shift', a.people, b.people, b.people - a.people, -1)}<tr><td>Busiest</td><td class="r">${pb(a)}</td><td class="r">${pb(b)}</td><td></td></tr></tbody></table>`);
+}
+// what can differ on the changed side
+const VSF = [['pickMethod', 'Picking', () => PICKS.pickMethod], ['route', 'Walking route', () => PICKS.route], ['placement', 'Where products sit', () => PICKS.placement], ['scenario', 'Storage', st => scens().filter(x => x.k !== 'rows' || st.set.scenario === 'rows' || app.set.scenario === 'rows')], ['auto', 'Automation', () => AUTS]], VSN = [['pickers', 'Pickers'], ['forklifts', 'Reach-truck drivers'], ['receivers', 'Receivers'], ['shippers', 'Shippers'], ['wrappers', 'Stretch wrappers']];
+function vsForm(x, now) {
+  const val = (st, k) => k === 'auto' ? autoOf(st.mode, st.tech) : st.set[k];
+  return `<div class="vsf">${VSF.map(([k, l, list]) => { const v = val(x.st, k), n = val(now, k), L = list(x.st); return `<label class="${v === n ? '' : 'diff'}"><span>${l}${v === n ? '' : ` <em>now ${esc((L.find(o => o.k === n) || { name: n }).name.toLowerCase())}</em>`}</span><select data-vs="${k}">${L.map(o => `<option value="${o.k}"${o.k === v ? ' selected' : ''}>${esc(o.name)}</option>`).join('')}</select></label>`; }).join('')}${VSN.map(([k, l]) => { const v = x.st.set[k], n = now.set[k], el = $('#' + k); return `<div class="vf${v === n ? '' : ' diff'}"><span>${l}${v === n ? '' : ` <em>now ${n}</em>`}</span><div class="cst" role="group" aria-label="${l}"><button type="button" data-vn="${k}" data-d="-1" aria-label="One less" ${v <= +el.min ? 'disabled' : ''}>−</button><b>${v}</b><button type="button" data-vn="${k}" data-d="1" aria-label="One more" ${v >= +el.max ? 'disabled' : ''}>+</button></div></div>`; }).join('')}</div>`;
+}
+function vsChange(k, v) {
+  const x = vsSetup(); if (!x) return; const st = x.st = JSON.parse(JSON.stringify(x.st)); if (k === 'auto') { const a = AUTS.find(a => a.k === v); st.mode = a.tech ? 'auto' : 'manual'; if (a.tech) Object.assign(st.tech, a.tech); } else st.set[k] = v; if (k === 'pickMethod' && v === 'zone') st.set.palTrip = 1;
+  if (!x.named) x.name = short(changes(jobNow(), jobFor(st))).slice(0, 40); saveSetups(); vsSync(); renderCompare(true);
+}
 function keepSetup(st, name) {
   const k = JSON.stringify(st.set) + st.mode + JSON.stringify(st.mode === 'auto' ? [st.tech, st.fleet] : 0), has = app.setups.find(x => JSON.stringify(x.st.set) + x.st.mode + JSON.stringify(x.st.mode === 'auto' ? [x.st.tech, x.st.fleet] : 0) === k); if (has) return has;
   if (app.setups.length >= 4) app.setups.shift(); const x = { id: ++setupId, name: name.slice(0, 40), st }; app.setups.push(x); saveSetups(); return x;
 }
-function addSetup(st, name) { const x = keepSetup(st, name); if (app.tab === 'cmp') renderCompare(true); return x; }
+function addSetup(st, name) { const x = keepSetup(st, name); vs.id = x.id; if (app.tab === 'cmp') { vsSync(); renderCompare(true); } return x; }
 const IDEAS = [
   ['Second wrapper', c => c.set.wrappers < 2 && c.mode !== 'auto', s => { s.set.wrappers = 2; }], ['Shortest walking route', c => c.set.route !== 'best' && !(c.mode === 'auto' && (c.tech.asrs || c.tech.arms)), s => { s.set.route = 'best'; }],
   ['Two pallets a trip', c => c.set.palTrip < 2 && c.set.pickMethod !== 'zone' && c.mode !== 'auto', s => { s.set.palTrip = 2; }], ['Zone picking', c => c.set.pickMethod !== 'zone' && c.mode !== 'auto', s => { s.set.pickMethod = 'zone'; s.set.palTrip = 1; }],
@@ -2124,15 +2199,18 @@ const CMP = [
 ];
 let cmpKey = '';
 function renderCompare(force) {
-  const now = setupNow(), key = JSON.stringify([jobFor(now), app.nDays, app.setups.map(s => s.id)]); if (!force && key === cmpKey) return; cmpKey = key;
-  const cols = [{ id: 0, name: 'Now', st: now }, ...app.setups], J = cols.map(c => jobFor(c.st)), ideas = IDEAS.filter(i => i[1](now)).slice(0, 6), full = app.setups.length >= 4;
-  $('#v-dash').innerHTML = `<section class="panel" id="cmpCard"><div class="ctop"><h4>Compare setups</h4><span class="msg">Every setup runs the same orders and trucks.</span><span class="sp"></span><div class="seg" role="group" aria-label="Days to run" id="nDays">${[1, 5, 10].map(n => `<button data-n="${n}" aria-pressed="${app.nDays === n}">${n} day${n > 1 ? 's' : ''}</button>`).join('')}</div><button class="btn" id="keepNow" ${full ? 'disabled title="Up to four saved setups"' : ''}>Save the current setup</button></div>
-    <div class="ideas" id="ideas" style="margin-bottom:8px">${full ? 'Remove a setup to try another idea.' : `Try an idea on today's setup: ${ideas.map(i => `<button class="chip" data-i="${IDEAS.indexOf(i)}">+ ${i[0]}</button>`).join('')}`}</div>
-    <div class="tablewrap" style="max-height:none"><table class="cmp"><thead><tr><th scope="col"><span class="msg">${app.nDays > 1 ? realDay() && app.data.orders.days.length > 1 ? `Average of ${app.nDays} of your days, from ${dayText(realDay())}` : `Average of ${app.nDays} days` : 'The day on screen'}</span></th>${cols.map((c, i) => `<th scope="col">${c.id ? `<input class="nm" data-id="${c.id}" value="${esc(c.name)}" maxlength="40" aria-label="Name of this setup">` : 'Now'}<div class="what">${i ? esc(short(changes(J[0], J[i]))) : 'What runs on the floor above'}</div>${c.id ? `<div class="btns"><button class="btn" data-use="${c.id}">Use it</button><button class="btn" data-del="${c.id}" aria-label="Remove ${esc(c.name)}">Remove</button></div>` : ''}</th>`).join('')}</tr></thead><tbody id="cmpBody"></tbody></table></div></section>`;
-  app.cmpJobs = J; J.forEach(runSetup); paintCompare();
+  const now = setupNow(), key = JSON.stringify([jobFor(now), app.nDays, vs.id, app.setups]); if (!force && key === cmpKey) return; cmpKey = key;
+  const cols = [{ id: 0, name: 'Now', st: now }, ...app.setups], J = cols.map(c => jobFor(c.st)), ideas = IDEAS.filter(i => i[1](now)).slice(0, 6), full = app.setups.length >= 4, x = vsSetup(), at = document.activeElement, back = at && at.closest('#v-dash') && (at.dataset.vs ? `[data-vs="${at.dataset.vs}"]` : at.dataset.vn ? `[data-vn="${at.dataset.vn}"][data-d="${at.dataset.d}"]` : ''), top = $('#v-dash').scrollTop;
+  $('#v-dash').innerHTML = `<section class="panel" id="vsCard"><h4>Compare two setups on the same day, side by side</h4><p class="lead">${x ? 'On the left is your setup now, on the right the same orders and trucks with your change. Both run by the same clock, so you see the effect as it happens.' : 'Pick a change to try. The floor above splits in two: your setup now on the left, and the same orders and trucks with the change on the right, by the same clock.'}</p>
+    <div class="ideas" id="ideas">${full ? 'Four setups are kept. Remove one below to try another idea.' : `Try a change: ${ideas.map(i => `<button class="chip" data-i="${IDEAS.indexOf(i)}">+ ${i[0]}</button>`).join('')}<button class="chip" id="keepNow">+ My own change</button>`}</div>
+    ${x ? `<div class="vsg"><div><h5>What is different on the right</h5>${vsForm(x, now)}<p class="note">A change here replays only the right side, up to the time on the clock.</p></div><div><h5>The difference right now</h5><div id="vsNow" aria-live="off"></div></div></div>` : ''}</section>
+    ${app.setups.length ? `<section class="panel" id="cmpCard"><div class="ctop"><h4>Does it hold on other days too?</h4><span class="msg">One day can be lucky. Run every setup over several days and compare the averages.</span><span class="sp"></span><div class="seg" role="group" aria-label="Days to run" id="nDays">${[1, 5, 10].map(n => `<button data-n="${n}" aria-pressed="${app.nDays === n}">${n} day${n > 1 ? 's' : ''}</button>`).join('')}</div></div>
+    <div class="tablewrap" style="max-height:none"><table class="cmp"><thead><tr><th scope="col"><span class="msg">${!app.nDays ? '' : app.nDays > 1 ? realDay() && app.data.orders.days.length > 1 ? `Average of ${app.nDays} of your days, from ${dayText(realDay())}` : `Average of ${app.nDays} days` : 'The day on screen'}</span></th>${cols.map((c, i) => `<th scope="col">${c.id ? `<input class="nm" data-id="${c.id}" value="${esc(c.name)}" maxlength="40" aria-label="Name of this setup">` : 'Now'}<div class="what">${i ? esc(short(changes(J[0], J[i]))) : 'Your setup in the Live tab'}</div>${c.id ? `<div class="btns">${c.id === vs.id ? '<span class="msg">On the right now</span>' : `<button class="btn" data-vsid="${c.id}">Show on the right</button>`}<button class="btn" data-use="${c.id}" title="Makes this your setup and restarts the day">Make it my setup</button><button class="btn" data-del="${c.id}" aria-label="Remove ${esc(c.name)}">Remove</button></div>` : ''}</th>`).join('')}</tr></thead><tbody id="cmpBody"></tbody></table></div></section>` : ''}`;
+  if (back) { const b = $('#v-dash ' + back); if (b) b.focus({ preventScroll: true }); } $('#v-dash').scrollTop = top;
+  app.cmpJobs = app.nDays ? J : null; if (app.nDays) J.forEach(runSetup); paintCompare(); vsUi();
 }
 function paintCompare() {
-  const box = $('#cmpBody'); if (!box || app.tab !== 'cmp' || !app.cmpJobs) return;
+  const box = $('#cmpBody'); if (!box || app.tab !== 'cmp') return; if (!app.cmpJobs) { box.innerHTML = `<tr><td colspan="${app.setups.length + 2}"><span class="msg">Choose 1, 5 or 10 days above to run them.</span></td></tr>`; return; }
   const X = app.cmpJobs.map(j => app.cmpRes.get(dayKey(j)) || { k: 0, n: app.nDays }), ok = X.filter(x => x.R).map(x => x.R), mx = Math.max(1, ...ok.map(r => r.cost));
   box.innerHTML = CMP.map(([l, val, show, sub, dir, bar], ri) => {
     const V = ok.map(val), top = dir && ok.length > 1 && ok.length === X.length ? (dir > 0 ? Math.max(...V) : Math.min(...V)) : null, spread = V.length && Math.max(...V) - Math.min(...V) > 0.004 * Math.max(...V.map(Math.abs));
@@ -2141,14 +2219,14 @@ function paintCompare() {
 }
 $('#v-dash').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (b.parentElement.id === 'nDays') { app.nDays = +d.n; renderCompare(true); } else if (b.id === 'keepNow') { addSetup(setupNow(), `Setup ${String.fromCharCode(65 + app.setups.length)}`); renderCompare(true); }
+  if (b.parentElement.id === 'nDays') { app.nDays = +d.n; renderCompare(true); } else if (b.id === 'keepNow') { addSetup(JSON.parse(JSON.stringify(setupNow())), 'My change'); } else if (d.vn) { const x = vsSetup(), el = $('#' + d.vn); if (x) vsChange(d.vn, clamp(x.st.set[d.vn] + +d.d, +el.min, +el.max)); } else if (d.vsid) { vs.id = +d.vsid; vsSync(); renderCompare(true); }
   else if (d.i != null && b.closest('#ideas')) { const st = JSON.parse(JSON.stringify(setupNow())); IDEAS[+d.i][2](st); addSetup(st, IDEAS[+d.i][0]); }
-  else if (d.use) { const x = app.setups.find(s => s.id === +d.use); app.setups = app.setups.filter(s => s !== x); useSetup(x.st, x.name); } else if (d.del) { app.setups = app.setups.filter(s => s.id !== +d.del); saveSetups(); renderCompare(true); }
+  else if (d.use) { const x = app.setups.find(s => s.id === +d.use); app.setups = app.setups.filter(s => s !== x); useSetup(x.st, x.name); } else if (d.del) { app.setups = app.setups.filter(s => s.id !== +d.del); saveSetups(); vsSync(); renderCompare(true); }
   else if (b.id === 'findGo') { findBest(); if (app.tab === 'case') renderCase(true); } else if (b.id === 'findStop') { if (app.road && app.road.on) app.road.halt = true; b.disabled = true; } else if (d.goal) { setGoal(+d.goal); if (app.tab === 'case') { if (app.road) findBest(); renderCase(true); } else { renderFinder(true); if (app.road) findBest(); } }
   else if (d.step) { app.step = d.step; paintNow(); $(`#steps [data-step=${d.step}]`).focus({ preventScroll: true }); } else if (b.id === 'slotCsv') slotCsv(d.place); else if (d.duo != null) openDuo(d.duo); else if (d.own != null) openData();
   else if (d.useStep) { const S = d.useStep === 'same' ? { job: stepOf('today').x.need.job } : d.useStep === 'early' ? { job: earlyOf(app.road).need.job } : d.useStep === 'later' ? { job: laterOf(app.road).need.job } : stepOf(d.useStep); useSetup(setupOf(S.job), STEPS.find(x => x[0] === d.useStep)?.[1] || ({ early: 'overtime', later: 'later pickups' }[d.useStep] || 'a bigger crew')); } else if (d.keepStep) { const S = stepOf(d.keepStep); keepSetup(setupOf(S.job), stepName(d.keepStep, S)); setTab('cmp'); }
 });
-$('#v-dash').addEventListener('change', e => { const t = e.target; if (t.classList.contains('nm')) { const x = app.setups.find(s => s.id === +t.dataset.id); if (x) { x.name = t.value.trim() || x.name; t.value = x.name; saveSetups(); } } else if (t.dataset.allow) { app.allow[t.dataset.allow] = t.checked; renderFinder(true); } });
+$('#v-dash').addEventListener('change', e => { const t = e.target; if (t.dataset.vs) vsChange(t.dataset.vs, t.value); else if (t.classList.contains('nm')) { const x = app.setups.find(s => s.id === +t.dataset.id); if (x) { x.named = true; x.name = t.value.trim() || x.name; t.value = x.name; saveSetups(); cmpKey = JSON.stringify([jobFor(setupNow()), app.nDays, vs.id, app.setups]); vsUi(); } } else if (t.dataset.allow) { app.allow[t.dataset.allow] = t.checked; renderFinder(true); } });
 $('#v-dash').addEventListener('mousemove', e => { if (app.tab === 'best' || app.tab === 'data' || app.tab === 'case') chartTip(e); }); $('#v-dash').addEventListener('mouseleave', () => { if (dtip) dtip.hidden = true; });
 
 /* ---------- improve: from today's setup to what the warehouse needs ----------
@@ -2156,7 +2234,7 @@ $('#v-dash').addEventListener('mousemove', e => { if (app.tab === 'best' || app.
 app.goal = 0.99; try { const g = +localStorage.getItem('whs.goal'); if ([0.95, 0.98, 0.99, 1].includes(g)) app.goal = g; } catch (e) {}
 function setGoal(g) { app.goal = g; try { localStorage.setItem('whs.goal', g); } catch (e) {} }
 app.allow = { crew: true, how: true, gear: true }; app.road = null; app.step = 'today'; app.find = null;
-const STEPS = [['today', 'Today'], ['pick', 'Picking style'], ['slot', 'Slotting'], ['auto', 'Automation'], ['need', 'What you need']];
+const STEPS = [['today', 'Today'], ['pick', 'Change how you pick'], ['slot', 'Move your products'], ['auto', 'Add automation'], ['need', 'Best setup']];
 const AKIND = { robots: ['Crew with robots', 'Mobile robots carry pallets, driverless reach trucks, pick-to-light'], stations: ['Crane storage, pick stations', 'Pallets come to the pickers'], arms: ['Crane storage, robot arms', 'Robot arms build the order pallets'] };
 const todayJob = () => jobFor({ ...setupNow(), mode: 'manual' }), roadKey = () => JSON.stringify([todayJob(), dataKey(), app.goal, app.allow]);
 // a job from the background runs as a setup for the floor
@@ -2200,7 +2278,7 @@ const stepName = (k, S) => k === 'today' ? styleName(S.job.set.pickMethod, S.job
 const perYear = d => d * app.cost.days;
 function renderFinder(force) {
   const X = app.road; if (!force && $('#road')) return; if (!X && !force) return; const on = !!(X && X.on), stale = X && X.key !== roadKey();
-  $('#v-dash').innerHTML = `<section class="panel" id="road"><div class="ctop"><h4>What would it take?</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg(on)}${on ? '<button class="btn" id="findStop">Stop</button>' : `<button class="btn${!X || stale ? ' pri' : ''}" id="findGo">${X ? 'Run again' : 'Run the what-ifs'}</button>`}</div>
+  $('#v-dash').innerHTML = `<section class="panel" id="road"><div class="ctop"><h4>Find the best setup for your goal</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg(on)}${on ? '<button class="btn" id="findStop">Stop</button>' : `<button class="btn${!X || stale ? ' pri' : ''}" id="findGo">${X ? 'Run again' : 'Find my best setup'}</button>`}</div>
     <p class="lead" id="roadSay" aria-live="polite"></p><div class="bar2" id="roadBar" ${on ? '' : 'hidden'}><i></i></div><div class="steps" role="tablist" aria-label="Steps" id="steps"></div><div class="sdet" id="sdet"></div>${stale || !hadWords(X) ? '' : `<p class="note">${hadWords(X)}</p>`}</section>`;
   sdetKey = ''; paintNow();
 }
@@ -2209,14 +2287,14 @@ function paintFinder() { if (finderDue) return; finderDue = true; requestAnimati
 function daysText() { const X = app.road, r = realDay(); if (r) { const D = app.data.orders.days, at = D.indexOf(r); return X.ks.map(k => dayText(D[(at + k) % D.length])).join(', '); } return `${X.ks.length} days, the busiest of the week included`; }
 function paintNow() {
   const X = app.road, say = $('#roadSay'), T = stepOf('today'), N = stepOf('need'), g = pc1(app.goal);
-  if (!X) { say.innerHTML = `Your setup today, then a different picking style, better slotting and automation, all on the same days. Then the people, equipment and space you need to ship <b>${g}</b> on time.`; }
+  if (!X) { say.innerHTML = `You choose the goal, the simulator looks for the way there. It runs your own days about 180 times with other ways of picking, better places for your products and automation, and finds the smallest crew that ships <b>${g}</b> on time. It takes a minute or two. To try one change yourself, use Compare.`; }
   else if (X.err) say.textContent = 'Something went wrong while running the days. Try again.';
   else if (X.on) { const p = Math.min(0.97, X.done / Math.max(X.of, X.done + 12)); $('#roadBar i').style.width = Math.round(100 * p) + '%'; say.innerHTML = `Simulated ${fmt(X.done)} days so far. ${!X.pick ? 'Every option runs with today\'s crew first.' : 'Now finding the crew each one needs.'} The floor keeps running meanwhile.`; }
   else if (N && T) { const same = N.held && T.r.onTime < X.target - 1e-9 && T.x.need && T.x.held && T.x.need.all, d = T.r.cost - N.r.cost, dp = Math.round(T.r.people - N.r.people); if (N.held && !dp && Math.abs(d) < 25 && T.r.onTime >= X.target - 1e-9) say.innerHTML = `Your setup already does it: <b>${pc1(T.r.onTime)}</b> of orders leave on time with <b>${Math.round(T.r.people)} people</b>. Another picking style or layout would not make the day cheaper.`; else say.innerHTML = `${N.held ? '' : `<b>${g} is out of reach</b> with what may change; this is the closest. `}Today <b>${pc1(T.r.onTime)}</b> of orders leave on time with <b>${Math.round(T.r.people)} people</b>. You need <b>${Math.round(N.r.people)}</b> to reach <b>${pc1(N.r.onTime)}</b>${dp > 0 ? `, ${dp} fewer` : dp < 0 ? `, ${-dp} more` : ''}, and the day costs ${Math.abs(d) < 25 ? 'the same' : `<b>${money0(Math.abs(d))} ${d > 0 ? 'less' : 'more'}</b>`}.${same && Math.round(same.people) > Math.round(N.r.people) ? ` Working the way you do now, it would take <b>${Math.round(same.people)} people</b> and ${money0(same.cost)} a day.` : ''}${X.key !== roadKey() ? ' <b>The setup or the day has changed since; run it again.</b>' : ''}`; }
   else say.textContent = 'Stopped before every option had run.';
   $('#steps').innerHTML = STEPS.map(([k, name], i) => {
     const S = stepOf(k), t = T && T.r, r = S && S.r, dl = (v, u) => !t || k === 'today' || !r ? '' : `<em>${Math.abs(v) < 0.5 ? 'same' : `${v > 0 ? '+' : '−'}${u}${fmt(Math.abs(v))}`}</em>`;
-    return `<button type="button" class="step" role="tab" aria-selected="${app.step === k}" data-step="${k}"><small>${i ? (k === 'need' ? 'The answer' : `What if ${i}`) : 'Your setup'}</small><b>${name}</b><span class="w">${S ? esc(stepName(k, S)) : X && X.on ? 'Running…' : ['Runs your days as they are', 'Single, batch, zone or wave', 'Move products to better places', 'Robots, cranes, robot arms', 'Crew, equipment and space'][i]}</span>
+    return `<button type="button" class="step" role="tab" aria-selected="${app.step === k}" data-step="${k}"><small>${i ? (k === 'need' ? 'Recommended' : `Option ${i}`) : 'Your setup'}</small><b>${name}</b><span class="w">${S ? esc(stepName(k, S)) : X && X.on ? 'Running…' : ['Runs your days as they are', 'Single, batch, zone or wave', 'Fast movers where walking is short', 'Robots, cranes, robot arms', 'The best of these together, with the crew it needs'][i]}</span>
       <dl><div><dt>On time</dt><dd class="${r ? (r.onTime >= X.target - 1e-9 ? 'ok' : 'no') : ''}">${r ? pc1(r.onTime) : '—'}</dd></div><div><dt>People</dt><dd>${r ? Math.round(r.people) : '—'}${r ? dl(Math.round(r.people) - Math.round(t ? t.people : 0), '') : ''}</dd></div><div><dt>Cost a day</dt><dd>${r ? money0(r.cost) : '—'}${r ? dl(r.cost - (t ? t.cost : 0), '$') : ''}</dd></div></dl></button>`;
   }).join('');
   const key = JSON.stringify([app.step, X && X.key, X && X.opts.map(x => [x.days.filter(Boolean).length, !!x.need]), !!(X && X.all), app.step === 'need' && app.find && app.find.pts.length, X && X.on]); if (key === sdetKey) return; sdetKey = key; $('#sdet').innerHTML = DETAIL[app.step](X); if (app.step === 'slot') drawSlots(); if (app.step === 'need') drawSearch();
@@ -2226,10 +2304,10 @@ const early = m => ({ 30: 'half an hour', 60: 'an hour', 90: 'an hour and a half
 const doBtns = (k, S) => S && S.job && k !== 'today' ? `<div class="btns"><button class="btn pri" data-use-step="${k}">See it on the floor</button><button class="btn" data-keep-step="${k}">Compare it</button>${k === 'need' || k === 'auto' ? '<button class="btn" data-go-case>Business case</button>' : ''}</div>` : '';
 const rowOf = (cells, on) => `<tr${on ? ' class="win"' : ''}>${cells.map((c, i) => `<td${i ? ' class="r"' : ''}>${c}</td>`).join('')}</tr>`;
 const crewList = (a, b) => { const C = changes(a, b).filter(([l]) => l !== 'Work done by'); return C.length ? `<ul class="chg">${C.map(([l, x, y]) => `<li><span>${esc(l)}</span><b>${esc(x)} → ${esc(y)}</b></li>`).join('')}</ul>` : '<p>No change to the crew or the equipment.</p>'; };
-const wait = X => `<p class="note">${X && X.on ? 'Running the days. The first results show up in a few seconds.' : 'Run the what-ifs to see this.'}</p>`;
+const wait = X => `<p class="note">${X && X.on ? 'Running the days. The first results show up in a few seconds.' : 'Press Find my best setup to see this.'}</p>`;
 const DETAIL = {
   today: X => {
-    const S = X && stepOf('today'); if (!S) return `<div class="s2"><div><h5>How it works</h5><p>1. Your setup runs your days as it is, so you see where it falls short.</p><p>2. Each what-if runs exactly the same orders and trucks, one change at a time.</p><p>3. Then it finds the smallest crew that still ships on time, for each what-if and for all of them together.</p></div><div><h5>${isSample() && !app.data.orders ? 'Running on sample data' : 'Running on your data'}</h5><p>${isSample() ? 'The answers are only as good as the data. Plug in your products and orders to get your own.' : `${esc(app.data.name)}: ${fmt(app.data.skus.length)} products${app.data.orders ? `, ${app.data.orders.days.length} days of orders` : ''}.`}</p><div class="btns"><button class="btn" data-own>${isSample() ? 'Use your own data' : 'Change the data'}</button></div></div></div>`;
+    const S = X && stepOf('today'); if (!S) return `<div class="s2"><div><h5>How it works</h5><p>1. Your setup runs your days as it is, so you see where it falls short.</p><p>2. Each option runs exactly the same orders and trucks, one change at a time.</p><p>3. Then it finds the smallest crew that still ships on time, for each option and for all of them together.</p></div><div><h5>${isSample() && !app.data.orders ? 'Running on sample data' : 'Running on your data'}</h5><p>${isSample() ? 'The answers are only as good as the data. Plug in your products and orders to get your own.' : `${esc(app.data.name)}: ${fmt(app.data.skus.length)} products${app.data.orders ? `, ${app.data.orders.days.length} days of orders` : ''}.`}</p><div class="btns"><button class="btn" data-own>${isSample() ? 'Use your own data' : 'Change the data'}</button></div></div></div>`;
     const r = S.r, U = Object.entries({ ...r.util, wrapper: r.wrapU }).filter(([k]) => !['clerk', 'supervisor', 'tech'].includes(k)).sort((a, b) => b[1] - a[1]), D = r.days, names = realDay() ? daysText().split(', ').reduce((a, x, i) => { if (i % 2) a[a.length - 1] += ', ' + x; else a.push(x); return a; }, []) : X.ks.map(k => k === 0 ? 'The day on screen' : k === 3 ? 'The busiest day' : 'Another day'), N = S.x.need;
     return `<div class="s3"><div><h5>Orders on time, day by day</h5>${D.map((v, i) => `<div class="bar"><span>${names[i] || ''}</span><span class="t"><i class="${v < X.target ? 'hot' : ''}" style="width:${Math.round(100 * v)}%"></i><u style="left:${100 * X.target}%"></u></span><span class="n">${pc1(v)}</span></div>`).join('')}<p class="note">The line is your ${pc1(X.target)} target.</p></div>
       <div><h5>How busy everyone is</h5>${U.map(([k, u]) => `<div class="bar"><span>${esc(ROLEW[k] || k)}</span><span class="t"><i class="${u > 0.85 ? 'hot' : ''}" style="width:${Math.round(100 * Math.min(1, u))}%"></i><u style="left:85%"></u></span><span class="n">${pct(u)}</span></div>`).join('')}<p class="note">Above 85% busy, work starts to queue.</p></div>
@@ -2445,27 +2523,29 @@ function startWords(o) { const L = [['buy', 'equipment'], ['build', 'building'],
 let caseKey = '';
 function renderCase(force) {
   const X = app.road, K = caseNow(); if (!K) { if (!force && $('#caseTab')) return paintCaseRun(); caseKey = '';
-    $('#v-dash').innerHTML = `<section class="panel" id="caseTab"><div class="ctop"><h4>The case for your boss</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg(!!(X && X.on))}${X && X.on ? '<button class="btn" id="findStop">Stop</button>' : '<button class="btn pri" id="findGo">Work out the case</button>'}</div>
+    $('#v-dash').innerHTML = `<section class="panel" id="caseTab"><div class="ctop"><h4>What should you do, and does it pay off?</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg(!!(X && X.on))}${X && X.on ? '<button class="btn" id="findStop">Stop</button>' : '<button class="btn pri" id="findGo">Work it out</button>'}</div>
       <p class="lead" id="caseRun" aria-live="polite"></p><div class="bar2" id="caseBar" ${X && X.on ? '' : 'hidden'}><i></i></div>
-      <div class="sdet"><div class="s3"><div><h5>For whom</h5><p>A distribution center or 3PL that misses its ship times and has to choose: more people, a better way of working, or automation.</p></div><div><h5>What you get</h5><p>What doing nothing costs a year, every option with its investment and payback, the one to choose, its risks and the first steps. On two pages to print, and as an Excel file with live formulas.</p></div><div><h5>Where the numbers come from</h5><p>Your orders and your building, run through whole simulated days. Prices and work rates are published figures or marked as assumptions, and you can change each one.</p><div class="btns" style="margin-top:10px">${isSample() ? '<button class="btn" id="caseOwn">Use your own data</button>' : ''}<button class="btn" id="caseMatch">Match it to your warehouse</button></div></div></div></div></section>`; return paintCaseRun(); }
+      <div class="sdet"><div class="s3"><div><h5>1. What staying as you are costs</h5><p>The late charges and the extra hours your setup costs in a year, from your own orders run through whole simulated days.</p></div><div><h5>2. Which option to choose</h5><p>More people, a better way of picking, better places for your products, or automation. Each one with the crew it needs, what it costs to start and when it pays back.</p></div><div><h5>3. How sure the answer is</h5><p>What happens if prices, wages or volumes turn out different, the risks and the first steps. Prices are published figures or marked as assumptions, and you can change each one.</p><div class="btns" style="margin-top:10px">${isSample() ? '<button class="btn" id="caseOwn">Use your own data</button>' : ''}<button class="btn" id="caseMatch">Match it to your warehouse</button></div></div></div></div></section>`; return paintCaseRun(); }
   if (!X.hard) setTimeout(runHard, 30); else if (!X.hard.on) setTimeout(runGrowth, 30, K);
   const key = JSON.stringify([X.key, app.kase, app.cost.days, K.stale, X.hard && X.hard.on, X.grow && X.grow[K.B.key] && X.grow[K.B.key].on, X.busy && X.busy[K.B.key] && X.busy[K.B.key].on, app.road.done]); if (!force && key === caseKey && $('#caseTab')) return; caseKey = key;
-  const { A, T, B, L } = K, S = caseSay(K), sy = caseSteps(K), ri = caseRisks(K), oldTop = $('#v-dash').scrollTop, open = !!$('#caseNums[open]'), hard = K.hard && !K.hard.on ? K.hard.r : null, HARD = K.hard ? K.hard.days : hardDays(), cls = v => v == null ? '' : v >= K.target - 0.005 ? 'good' : v < K.target - 0.05 ? 'bad' : 'warnc';
-  $('#v-dash').innerHTML = `<section class="panel" id="caseTab"><div class="ctop"><h4>The case for your boss</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg()}<button class="btn${K.stale ? ' pri' : ''}" id="findGo">Run again</button><button class="btn" id="caseXlsx" title="Every result as a formula, so prices and assumptions can be typed over">Excel with formulas</button><button class="btn pri" id="casePrint">Print the case</button></div>
+  const { A, T, B, L } = K, S = caseSay(K), sy = caseSteps(K), ri = caseRisks(K), oldTop = $('#v-dash').scrollTop, open = new Set($$('#caseTab details[open]').map(d => d.id)), fold = (id, t, h) => `<details class="sdet fold" id="${id}" ${open.has(id) ? 'open' : ''}><summary>${t}</summary>${h}</details>`, hard = K.hard && !K.hard.on ? K.hard.r : null, HARD = K.hard ? K.hard.days : hardDays(), cls = v => v == null ? '' : v >= K.target - 0.005 ? 'good' : v < K.target - 0.05 ? 'bad' : 'warnc';
+  $('#v-dash').innerHTML = `<section class="panel" id="caseTab"><div class="ctop"><h4>What should you do, and does it pay off?</h4><span class="sp"></span><span class="msg">Orders that must leave on time</span>${goalSeg()}<button class="btn${K.stale ? ' pri' : ''}" id="findGo">Run again</button><button class="btn" id="caseXlsx" title="Every result as a formula, so prices and assumptions can be typed over">Excel with formulas</button><button class="btn pri" id="casePrint">Print it</button></div>
     ${K.stale ? '<p class="lead"><b>The setup or the day has changed since this was worked out.</b> Run it again.</p>' : ''}
     <p class="caseq">${esc(S.problem)} <b>${esc(S.answer)}</b></p>
-    <div class="case3"><div><small>Doing nothing costs</small><b class="${S.lost > 0 ? 'bad' : ''}">${S.lost > 0 ? money(S.lost) + ' a year' : 'Nothing extra'}</b><span>${S.none ? 'No option does better.' : S.lost > 0 ? `${money(S.lateSaved)} in late charges${S.run > 0 ? ` and ${money(S.run)} more to run than needed` : S.run < 0 ? `, less the ${money(-S.run)} a year the change costs to run` : ''}. That is ${money(S.lost / 12)} for every month of waiting.` : 'As far as late charges go. Lost customers are not counted.'}</span></div>
+    <div class="case3"><div><small>Staying as you are costs</small><b class="${S.lost > 0 ? 'bad' : ''}">${S.lost > 0 ? money(S.lost) + ' a year' : 'Nothing extra'}</b><span>${S.none ? 'No option does better.' : S.lost > 0 ? `${money(S.lateSaved)} in late charges${S.run > 0 ? ` and ${money(S.run)} more to run than needed` : S.run < 0 ? `, less the ${money(-S.run)} a year the change costs to run` : ''}. That is ${money(S.lost / 12)} for every month of waiting.` : 'As far as late charges go. Lost customers are not counted.'}</span></div>
       <div><small>${B.held ? 'Recommended' : 'Closest to the goal'}</small><b>${esc(B.name)}</b><span>${S.none ? esc(B.how) : `${esc(B.how)}. ${money(B.m.spent)} to start: ${startWords(B)}.`}</span>${S.none || K.stale ? '' : '<button class="btn duob" data-duo><svg width="11" height="11" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 .8 13 7 3 13.200z"/></svg>Watch it next to today</button>'}</div>
       <div><small>Pays back in</small><b>${S.none ? '—' : B.m.pay == null ? 'It does not' : monthsWord(B.m.pay)}</b><span>${S.none ? '' : `Worth ${money(B.m.npv)} over ${A.years} years in today's money, at ${A.disc}% a year.`}</span></div></div>
-    <div class="tablewrap tall"><table class="opt3 caset"><thead><tr><th>Option</th><th class="r">On time</th><th class="r">People</th><th class="r">To start</th><th class="r">Running cost a year</th><th class="r">Late charges a year</th><th class="r">Better than today, a year</th><th class="r">Pays back in</th></tr></thead><tbody>${L.map(o => rowOf([`<b>${esc(o.name)}</b><small>${esc(o.how)}</small>`, `<span class="${o.held ? 'good' : 'bad'}">${pc1(o.r.onTime)}</span>`, Math.round(o.r.people), o === T ? '$0' : money(o.m.spent), `${money(o.m.run)}<small>${perCase(K, o)}</small>`, money(o.m.late), o === T ? '' : signed(o.m.gain), o === T ? '' : monthsWord(o.m.pay)], o === B)).join('')}</tbody></table></div>
+    <h5 class="caseh">Your options, with the crew each one needs</h5>
+    <div class="tablewrap tall"><table class="opt3 caset"><thead><tr><th>Option</th><th class="r">On time</th><th class="r">People</th><th class="r">To start</th><th class="r">Better off a year</th><th class="r">Pays back in</th></tr></thead><tbody>${L.map(o => rowOf([`<b>${esc(o.name)}</b><small>${esc(o.how)}</small>`, `<span class="${o.held ? 'good' : 'bad'}">${pc1(o.r.onTime)}</span>`, Math.round(o.r.people), o === T ? '$0' : money(o.m.spent), o === T ? '' : signed(o.m.gain), o === T ? '' : monthsWord(o.m.pay)], o === B)).join('')}</tbody></table></div>
     <p class="note">${officeWords()} ${hadWords(K.stale ? null : app.road)}</p>${[askWords(K), bridgeWords(K)].filter(Boolean).map(w => `<p class="note">${esc(w)}</p>`).join('')}${K.up ? `<p class="note">${esc(upWords(K))}</p>` : ''}
-    <div class="sdet case2"><div><h5>Money ahead of doing nothing</h5>${caseChart(K)}<p class="note">Everything is paid at the start, and nothing comes back until the option runs.${L.some(o => o !== T && o !== B && o.m.pay == null) ? ` Not shown, because ${L.filter(o => o !== T && o !== B && o.m.pay == null).length > 1 ? 'they never catch' : 'it never catches'} up within ${A.years} years: ${esc(andList(L.filter(o => o !== T && o !== B && o.m.pay == null).map(o => plainName(o))))}.` : ''}</p></div>
+    <div class="sdet"><h5>First steps</h5><ol class="caset2" style="--n:${sy.length}">${sy.map(([w, x]) => `<li><b>${esc(w)}</b><span>${esc(x)}</span></li>`).join('')}</ol>${S.none ? '' : `<div class="btns"><button class="btn pri" data-case-use="${B.key}">See it on the floor</button>${K.stale ? '' : '<button class="btn" data-duo>Watch it next to today</button>'}${B.moves ? '<button class="btn" id="slotCsv" data-place="${B.job.set.placement}">Product moves (.csv)</button>' : ''}</div>`}</div>
+    ${fold('caseSure', 'How sure is this? If prices, wages or volumes turn out different', `<div class="case2"><div><h5>Money ahead of doing nothing</h5>${caseChart(K)}<p class="note">Everything is paid at the start, and nothing comes back until the option runs.${L.some(o => o !== T && o !== B && o.m.pay == null) ? ` Not shown, because ${L.filter(o => o !== T && o !== B && o.m.pay == null).length > 1 ? 'they never catch' : 'it never catches'} up within ${A.years} years: ${esc(andList(L.filter(o => o !== T && o !== B && o.m.pay == null).map(o => plainName(o))))}.` : ''}</p></div>
       <div><h5>What if the numbers are off?</h5><div class="tablewrap"><table class="opt3"><thead><tr><th></th><th>Best choice then</th><th class="r">${esc(S.none ? 'Pays back in' : 'This one pays back in')}</th></tr></thead><tbody>${K.test.map(t => `<tr><td>${t.name}</td><td class="${t.same ? 'good' : 'warnc'}">${t.same ? 'Still this one' : esc(t.best.name)}</td><td class="r">${S.none ? '' : monthsWord(t.pay)}</td></tr>`).join('')}</tbody></table></div>
       ${turnRows(K).length ? `<h5 style="margin-top:18px">When would automation win?</h5><div class="tablewrap"><table class="opt3"><thead><tr><th>One of these is enough</th><th class="r">Now</th><th class="r">It wins at</th></tr></thead><tbody>${turnRows(K).map(r => rowOf([r[0], r[1], `<b>${r[2]}</b>`])).join('')}</tbody></table></div><p class="note">For ${esc(plainName(K.turn.b))}, against ${esc(K.turn.a.name.toLowerCase())}. The first line is the price to ask vendors for.</p>` : turnRoom(K) ? `<p class="note">${esc(turnRoom(K))}</p>` : ''}
-</div></div>
-    <div class="sdet case2"><div><h5>What if the day is harder?</h5><div class="tablewrap tall"><table class="opt3"><thead><tr><th>Orders on time on the busiest day</th>${HARD.map(h => `<th class="r">${h[1]}</th>`).join('')}</tr></thead><tbody>${L.map(o => rowOf([esc(o.name), ...HARD.map(([k]) => hard && hard[o.key] && hard[o.key][k] != null ? `<span class="${cls(hard[o.key][k])}">${pc1(hard[o.key][k])}</span>` : '<small>running</small>')], o === B)).join('')}</tbody></table></div><p class="note">Short of hands: one in ten people off sick, pickers first. For crane storage, one crane out of service.</p><h5 style="margin-top:18px">How much more could you take on?</h5>${roomWords(K) ? `<p class="note" style="margin-top:0">Orders on time when that busiest day brings fewer orders, or more.</p>${roomChart(K)}<p class="note">${esc(roomWords(K))}</p>` : '<p class="note">Running the busiest day with fewer orders and with more.</p>'}</div><div><h5>Risks, and what to do about them</h5><ul class="casel">${ri.map(([w, x]) => `<li><b>${esc(w)}</b><span>${esc(x)}</span></li>`).join('')}</ul></div></div>
-    <div class="sdet"><h5>First steps</h5><ol class="caset2" style="--n:${sy.length}">${sy.map(([w, x]) => `<li><b>${esc(w)}</b><span>${esc(x)}</span></li>`).join('')}</ol>${S.none ? '' : `<div class="btns"><button class="btn pri" data-case-use="${B.key}">See it on the floor</button>${K.stale ? '' : '<button class="btn" data-duo>Watch it next to today</button>'}${B.moves ? '<button class="btn" id="slotCsv" data-place="${B.job.set.placement}">Product moves (.csv)</button>' : ''}</div>`}</div>
-    <details class="sdet" id="caseNums" ${open ? 'open' : ''}><summary>The numbers behind it, ${CASE.META.filter(([k]) => app.kase[k] != null).length} of ${CASE.META.length} changed by you</summary><p class="note">Labor, racks and equipment prices are under Manual vs automated. Not counted: lost customers and used equipment you could sell.</p><div class="casen">${CASE.META.map(([k, l, u, , lo, hi, st, src, why, see]) => `<label><span>${esc(l)}<small>${app.kase[k] != null ? '<em class="own">yours</em>' : k === 'value' && valueOfCases() != null ? '<em class="own">from your products</em>' : src ? `<a href="${CASE.SOURCES[src][1]}" target="_blank" rel="noopener" title="${esc(CASE.SOURCES[src][0])}">published</a>` : 'assumption'}${why ? ` · ${see ? `<a href="${CASE.SOURCES[see][1]}" target="_blank" rel="noopener" title="${esc(CASE.SOURCES[see][0])}">${esc(why)}</a>` : esc(why)}` : ''}</small></span><i><input type="number" data-kase="${k}" value="${A[k]}" min="${lo}" max="${hi}" step="${st}"> ${esc(u)}</i></label>`).join('')}</div>${Object.keys(app.kase).length ? '<button class="btn" id="caseReset">Back to the starting numbers</button>' : ''}</details></section>`;
+</div></div>`)}
+    ${fold('caseHard', 'What if the day is harder, or the business grows?', `<div class="case2"><div><h5>What if the day is harder?</h5><div class="tablewrap tall"><table class="opt3"><thead><tr><th>Orders on time on the busiest day</th>${HARD.map(h => `<th class="r">${h[1]}</th>`).join('')}</tr></thead><tbody>${L.map(o => rowOf([esc(o.name), ...HARD.map(([k]) => hard && hard[o.key] && hard[o.key][k] != null ? `<span class="${cls(hard[o.key][k])}">${pc1(hard[o.key][k])}</span>` : '<small>running</small>')], o === B)).join('')}</tbody></table></div><p class="note">Short of hands: one in ten people off sick, pickers first. For crane storage, one crane out of service.</p><h5 style="margin-top:18px">How much more could you take on?</h5>${roomWords(K) ? `<p class="note" style="margin-top:0">Orders on time when that busiest day brings fewer orders, or more.</p>${roomChart(K)}<p class="note">${esc(roomWords(K))}</p>` : '<p class="note">Running the busiest day with fewer orders and with more.</p>'}</div></div>`)}
+    ${fold('caseRisk', 'Risks, and what to do about them', `<ul class="casel">${ri.map(([w, x]) => `<li><b>${esc(w)}</b><span>${esc(x)}</span></li>`).join('')}</ul>`)}
+    ${fold('caseNums', `Running costs and the prices behind it, ${CASE.META.filter(([k]) => app.kase[k] != null).length} of ${CASE.META.length} changed by you`, `<div class="tablewrap"><table class="opt3"><thead><tr><th>Option</th><th class="r">Running cost a year</th><th class="r">A case</th><th class="r">Late charges a year</th></tr></thead><tbody>${L.map(o => rowOf([esc(o.name), money(o.m.run), perCase(K, o), money(o.m.late)], o === B)).join('')}</tbody></table></div><p class="note">Labor, racks and equipment prices are under Automation. Not counted: lost customers and used equipment you could sell.</p><div class="casen">${CASE.META.map(([k, l, u, , lo, hi, st, src, why, see]) => `<label><span>${esc(l)}<small>${app.kase[k] != null ? '<em class="own">yours</em>' : k === 'value' && valueOfCases() != null ? '<em class="own">from your products</em>' : src ? `<a href="${CASE.SOURCES[src][1]}" target="_blank" rel="noopener" title="${esc(CASE.SOURCES[src][0])}">published</a>` : 'assumption'}${why ? ` · ${see ? `<a href="${CASE.SOURCES[see][1]}" target="_blank" rel="noopener" title="${esc(CASE.SOURCES[see][0])}">${esc(why)}</a>` : esc(why)}` : ''}</small></span><i><input type="number" data-kase="${k}" value="${A[k]}" min="${lo}" max="${hi}" step="${st}"> ${esc(u)}</i></label>`).join('')}</div>${Object.keys(app.kase).length ? '<button class="btn" id="caseReset">Back to the starting numbers</button>' : ''}`)}</section>`;
   $('#v-dash').scrollTop = oldTop;
 }
 function paintCaseRun() { const X = app.road, el = $('#caseRun'); if (!el) return; if (!X) el.textContent = 'Runs your days as they are and with every option, then puts the results in money. ' + (known.ready() ? 'The sample is ready at once; your own data takes a minute or two.' : 'It takes a minute or two.'); else if (X.err) el.textContent = 'Something went wrong while running the days. Try again.'; else if (X.on) { el.textContent = `Simulated ${fmt(X.done)} days so far. The floor keeps running meanwhile.`; $('#caseBar i').style.width = Math.round(100 * Math.min(0.97, X.done / Math.max(X.of, X.done + 12))) + '%'; } else el.textContent = 'Stopped before every option had run.'; }
@@ -2525,7 +2605,7 @@ function drawSearch() {
   box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${P.length} setups tried: cost of the day against orders on time">${g}</svg>`;
 }
 function renderDash(force) {
-  const el = $('#v-dash'), tab = app.tab; if (tab === 'live') { renderLive(); return; } if (tab === 'best') { renderFinder(force || !$('#road')); return; } if (tab === 'case') { renderCase(force); return; } if (tab === 'cmp') { renderCompare(force); return; }
+  const tab = app.tab, el = $(tab === 'auto' ? '#autoOut' : '#v-dash'); if (tab === 'live') { renderLive(); return; } if (tab === 'best') { renderFinder(force || !$('#road')); return; } if (tab === 'case') { renderCase(force); return; } if (tab === 'cmp') { renderCompare(force); return; }
   const s = cur(), m = E.summary(s), ds = E.dockStats(s), ended = (!app.auto || app.auto.ended) && app.man.ended;
   // a detail tab holds still while it is read; only the dock timeline follows the shift
   const fresh = el.dataset.k === tab + app.show && !force; if (fresh && (tab !== 'dock' || Math.abs(+el.dataset.t - s.t) < 120)) return;
@@ -2534,20 +2614,20 @@ function renderDash(force) {
   if (tab === 'data') h += dataCard();
   if (tab === 'year') h += seasonCard();
   // manual vs automated
-  if (tab === 'auto' && !(app.mode === 'auto' && app.auto)) h += `<section class="panel"><h4>Manual vs automated</h4><p class="lead">Add robots and both warehouses run the same orders and trucks side by side. This tab then shows the people, service and payback of each.</p><button class="btn pri" id="goAuto">Switch on automation</button></section>`;
+  if (tab === 'auto' && !(app.mode === 'auto' && app.auto)) h += `<section class="panel"><h5 class="num1"><i>2</i>See what it changes</h5><p class="lead">Nothing is automated now. Choose one of the three levels above, then switch single technologies on or off and set how many of each. The people, orders on time and payback of both warehouses show up here.</p></section>`;
   if (tab === 'auto' && app.mode === 'auto' && app.auto) {
     const Z = seasonNow(), yearB = !!Z && app.basis === 'year', bkey = yearB ? 'year' : realDay() ? 'real' : app.set.season === 'avg' ? 'avg' : Z && Z.sel === Z.peakOut ? 'peak' : 'month';
     const basisSeg = Z ? `<div class="toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px"><span class="msg">Payback basis</span><div class="seg" role="group" aria-label="Payback basis" id="dBasis">${[['year', 'Whole year · 12 months'], ...(realDay() ? [['real', dayText(realDay())]] : []), ['avg', 'Average day'], ['peak', `Peak day · ${Z.peakOut.short}`], ...(bkey === 'month' ? [['month', `${Z.sel.short} day`]] : [])].map(([k, l]) => `<button data-b="${k}" aria-pressed="${bkey === k}">${l}</button>`).join('')}</div></div>` : '';
-    if (!ended) h += `<section class="panel"><h4>Manual vs automated</h4>${basisSeg}<p class="lead">Both warehouses are running the same orders and trucks. The comparison and payback need the whole shift.</p><button class="btn pri" id="dSkip2">Run the full day now</button></section>`;
+    if (!ended) h += `<section class="panel"><h5 class="num1"><i>2</i>See what it changes</h5><p class="lead">Both warehouses are running this day now. Switch between Automated and Manual on the floor above to watch each one. People, orders on time and payback are ready when the shift ends.</p><button class="btn pri" id="dSkip2">Finish the day now</button></section>`;
     else if (yearB && !yearReady(true)) {
       if (!app.yearRun) setTimeout(() => runYear(true), 0);
-      h += `<section class="panel"><h4>Manual vs automated · whole year</h4>${basisSeg}<p class="lead"><b data-yearprog>Starting the 12 months…</b> Every month runs on both floors, so labor follows the season and the payback covers a whole year (about 20 seconds). <b>Average day</b> and <b>Peak day</b> answer straight away.</p></section>`;
+      h += `<section class="panel"><h5 class="num1"><i>2</i>What it changes over a whole year</h5>${basisSeg}<p class="lead"><b data-yearprog>Starting the 12 months…</b> Every month runs on both floors, so labor follows the season and the payback covers a whole year (about 20 seconds). <b>Average day</b> and <b>Peak day</b> answer straight away.</p></section>`;
     }
     else {
       const R = yearB ? compareYear() : compare(), roi = R.roi, Y = R.year, techs = Object.entries(app.auto.tech).filter(([k, v]) => v).map(([k]) => ({ asrs: 'AS/RS', arms: 'robotic arms', af: 'automated forklifts', amr: 'AMRs', ptl: 'pick-to-light', shuttle: 'pallet shuttles' }[k])).filter(Boolean);
       const row = (l, vb, va, good) => `<tr><td>${l}</td><td class="r">${vb}</td><td class="r ${good === 1 ? 'good' : good === -1 ? 'bad' : ''}">${va}</td></tr>`;
       const sgn = (x, y, lowGood) => x === y ? 0 : (lowGood ? (y < x ? 1 : -1) : (y > x ? 1 : -1));
-      h += `<section class="panel"><h4>Manual vs automated · ${Y ? 'whole year' : Z && Z.sel ? `${Z.sel.label} day` : 'same day'}</h4>
+      h += `<section class="panel"><h5 class="num1"><i>2</i>What it changes ${Y ? 'over a whole year' : Z && Z.sel ? `on a day in ${Z.sel.label}` : 'on the same day'}</h5>
         ${basisSeg}
         <p class="lead">Automated with <b>${esc(techs.join(', ') || 'nothing yet')}</b>. ${Y ? `Labor is month by month: each month's simulated day sets the people each floor needs to stay at or under 85% busy (plus 8% cover for absence), times that month's working days (${Y.days} a year). Manual equipment is sized for the peak crew.` : `Headcount keeps every role at or under 85% busy, plus 8% cover for absence, on ${Z && Z.sel ? `the ${Z.sel.label} day` : 'the average day'}, repeated for every working day${Z && Z.sel ? `, so yearly labor is ${Z.sel.iOut > 1.02 ? 'above' : Z.sel.iOut < 0.98 ? 'below' : 'close to'} a real year` : ''}.${Z ? ' <b>Whole year</b> runs all 12 months.' : ''}`}</p>
         <div class="toolbar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px"><span class="msg">Labor as simulated: <b>${app.plan.shift.shifts} shift${app.plan.shift.shifts > 1 ? 's' : ''}</b> (${hhmm(app.set.shiftStart)}–${hhmm(app.set.shiftEnd)}, ${(app.plan.shift.paid).toFixed(1)} paid hours a person). If the same day also ran on more shifts, with the volume to match: payback at 2 · 3 shifts ${[2, 3].map(k => { const r = CO.roi(R.base, R.auto, { ...app.cost, shifts: k }); return r.pay == null ? 'none' : r.pay < 0.05 ? 'now' : r.pay.toFixed(1) + ' yr'; }).join(' · ')}</span></div>
@@ -2577,20 +2657,18 @@ function renderDash(force) {
     }
   }
   // storage
-  if (tab === 'storage') h += `<section class="panel"><h4>Storage layouts · your products in this building</h4><p class="lead">Click a row to switch the layout. Denser racking fits more pallets but leaves fewer pick faces, so slow SKUs need reserve drops, and rear pallets need honeycomb moves.</p><div class="tablewrap">${scenTable()}</div>
+  if (tab === 'storage') h += `<section class="panel"><h4>Storage layouts · your products in this building</h4><p class="lead">Click a row to switch the layout; the day then restarts. Denser racking fits more pallets but leaves fewer pick faces, so slow SKUs need reserve drops, and rear pallets need honeycomb moves.</p><div class="tablewrap">${scenTable()}</div>
     <p class="note">This shift on ${esc(scenWords(app.set))}: ${fmt(app.man.k.drops)} reserve drops, ${fmt(app.man.k.honey)} honeycomb moves, picker waits ${((app.man.k.waitDrop + app.man.k.waitRep) / 60).toFixed(0)} min, aisles blocked ${(app.man.k.aisleBlk / 60).toFixed(0)} pallet-minutes.</p></section>`;
   // dock and yard
   if (tab === 'dock') h += `<section class="panel"><div class="ptop"><h4>Dock and yard</h4><button type="button" class="btn" data-a="trucks">Change the truck times</button></div><p class="lead">${ds.arrived} of ${ds.total} trucks arrived, ${ds.onTime} within 15 minutes of their appointment. ${ds.yarded ? `<b>${ds.yarded} waited in the yard</b>, ${(ds.yw / 60).toFixed(0)} min on average.` : 'None had to wait in the yard.'} Door use: ${ds.doorUse.map(d => `${d.id} ${pct(d.u)}`).join(' · ')}.</p>
     <canvas id="gantt" aria-label="Door and yard schedule"></canvas>
     <div class="legend" style="padding:8px 0 0"><span><i class="sw" style="background:#9085e9"></i>Inbound at a door</span>${s.carriers.map(c => `<span><i class="sw" style="background:${c.color}"></i>${esc(c.name)}</span>`).join('')}<span><i class="sw" style="background:rgba(250,178,25,.5)"></i>Waiting in the yard</span></div>
     <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th>Truck</th><th>Partner</th><th class="r">Appt</th><th class="r">Gate</th><th class="r">Door</th><th class="r">Left</th><th class="r">Turn</th></tr></thead><tbody>${s.trucks.slice().sort((x, y) => x.appt - y.appt).map(T => `<tr><td>${esc(T.id)}</td><td>${esc(T.partner)}</td><td class="r">${s.clock(T.appt)}</td><td class="r">${T.tl.gate != null ? s.clock(T.tl.gate) : '—'}</td><td class="r">${T.door ? T.door.id : T.tl.dock != null ? '✓' : '—'}</td><td class="r">${T.tl.out != null ? s.clock(T.tl.out) : '—'}</td><td class="r">${T.tl.out != null ? ((T.tl.out - T.tl.gate) / 60).toFixed(0) + ' min' : ''}</td></tr>`).join('')}</tbody></table></div></section>`;
-  if (tab === 'auto' && app.mode === 'auto') h += `<section class="panel"><h4>Sources</h4><ul class="src">${Object.values(CO.SOURCES).map(([l, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join('')}</ul></section>`;
   const top = el.scrollTop; el.innerHTML = h; el.scrollTop = top;
   ganttDraw(s);
-  const ga = $('#goAuto'); if (ga) ga.addEventListener('click', () => { setMode('auto'); openPanel('tech'); renderDash(true); });
   for (const id of ['dSkip', 'dSkip2']) { const b = $('#' + id); if (b) b.addEventListener('click', () => skipToEnd(() => renderDash(true))); }
-  el.querySelectorAll('tr[data-scen]').forEach(tr => tr.addEventListener('click', () => { pickScen(tr.dataset.scen); renderScen(); restart(false); renderTech(); }));
-  const goMonth = k => { app.basis = 'day'; touch('orderDay'); app.set.orderDay = null; app.set.season = k; renderSeason(); restart(false); renderTech(); };
+  el.querySelectorAll('tr[data-scen]').forEach(tr => tr.addEventListener('click', () => { pickScen(tr.dataset.scen); renderScen(); restartNow(); }));
+  const goMonth = k => { app.basis = 'day'; touch('orderDay'); app.set.orderDay = null; app.set.season = k; renderSeason(); restartNow(); };
   el.querySelectorAll('[data-season]').forEach(b => b.addEventListener('click', () => goMonth(b.dataset.season)));
   el.querySelectorAll('tr[data-season-row]').forEach(tr => tr.addEventListener('click', () => goMonth(tr.dataset.seasonRow)));
   const sc = $('#seasonCard'); if (sc) { sc.addEventListener('click', e => { const t = e.target.closest('svg [data-m]'); if (t) { if (dtip) dtip.hidden = true; goMonth(t.dataset.m); } }); sc.addEventListener('mousemove', chartTip); sc.addEventListener('mouseleave', () => { if (dtip) dtip.hidden = true; }); }
@@ -2691,11 +2769,11 @@ function renderLive() {
   if (box.dataset.k !== key) { box.dataset.k = key; box.innerHTML = sel.panels.map(p => `<section class="pn" data-pn="${p}"><h3><span>${PANELS[p].l}</span><small></small></h3><div class="bd"></div></section>`).join(''); }
   for (const p of sel.panels) { const el = box.querySelector(`[data-pn=${p}]`), r = PANELS[p].f(c), bd = el.lastElementChild; if (bd._h !== r.h) { bd._h = r.h; bd.innerHTML = r.h; } el.querySelector('small').textContent = r.sub || ''; }
 }
-$('#kpiHead').addEventListener('click', e => { if (e.target.id === 'actBtn') return openEvents(e.target); if (e.target.id !== 'advBtn' || !adv) return; app.set[adv.key] = adv.val; touch(adv.key); syncSliders(); restart(false); renderTech(); setPlay(true); });
+$('#kpiHead').addEventListener('click', e => { if (e.target.id === 'actBtn') return openEvents(e.target); if (e.target.id !== 'advBtn' || !adv) return; app.set[adv.key] = adv.val; touch(adv.key); syncSliders(); restartNow(); setPlay(true); });
 
-const TABS = [['live', 'Live'], ['best', 'Improve'], ['case', 'Business case'], ['cmp', 'Compare'], ['data', 'Your data'], ['dock', 'Dock and trucks'], ['storage', 'Storage'], ['year', 'Seasons'], ['auto', 'Manual vs automated']];
+const TABS = [['live', 'Live'], ['cmp', 'Compare'], ['best', 'Find the best setup'], ['auto', 'Automation'], ['case', 'Business case'], ['data', 'Your data'], ['dock', 'Dock and trucks'], ['storage', 'Storage'], ['year', 'Seasons']];
 function renderTabs() {
-  $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" data-t="${k}" aria-selected="${app.tab === k}">${l}</button>`).join('') + (app.tab === 'live'
+  $('#tabs').innerHTML = TABS.map(([k, l]) => `${k === 'data' ? '<span class="grp" aria-hidden="true">Details</span>' : ''}<button role="tab" data-t="${k}" aria-selected="${app.tab === k}">${l}</button>`).join('') + (app.tab === 'live'
     ? `<div class="tools"><button class="btn lnk" id="realBtn" aria-haspopup="dialog" title="This day against published warehouse figures, with their sources">Is this realistic?</button><div class="seg" role="group" aria-label="Dashboard view" id="dviews">${Object.entries(VIEWS).map(([k, v]) => `<button data-v="${k}" aria-pressed="${app.dash.view === k}">${v.name}</button>`).join('')}${app.dash.view === 'custom' ? '<button data-v="custom" aria-pressed="true">My view</button>' : ''}</div><button class="btn" id="custBtn" aria-haspopup="dialog">Customize</button></div>` : '');
 }
 $('#tabs').addEventListener('click', e => {
@@ -2764,15 +2842,15 @@ $('#realBox').addEventListener('click', e => {
 function saveDash() { try { localStorage.setItem('whs.dash', JSON.stringify(app.dash)); } catch (e) {} renderTabs(); renderLive(); }
 function setTab(t) {
   app.tab = TABS.some(x => x[0] === t) ? t : 'live'; renderTabs();
-  $('#v-live').hidden = app.tab !== 'live'; $('#v-dash').hidden = app.tab === 'live';
-  if (app.tab === 'live') renderLive(); else { renderDash(true); $('#v-dash').scrollTop = 0; }
+  $('#v-live').hidden = app.tab !== 'live'; $('#v-dash').hidden = app.tab === 'live' || app.tab === 'auto'; $('#v-auto').hidden = app.tab !== 'auto'; placeTech(); vsSync();
+  if (app.tab === 'live') renderLive(); else { renderDash(true); $('#v-dash').scrollTop = $('#v-auto').scrollTop = 0; }
 }
 /* ================= live events: break something or step in while the shift runs ================= */
 const EV = E.EVENTS, EIC = {
   fork: '<path d="M3 3v9M3 12h4M7 5h4l2.500 4v3H7z"/><circle cx="8.500" cy="14" r="1.500"/><circle cx="13" cy="14" r="1.500"/>', crane: '<path d="M4 2v14M12 2v14M4 7h8M6 7v4h4V7"/>', wrapper: '<circle cx="9" cy="9" r="6.500"/><path d="M6 6h6v6H6z"/>', door: '<path d="M3 16V3h12v13M3 7h12M3 11h12"/>', spill: '<path d="M9 2c3 4 5 6 5 8.700A5 5 0 0 1 4 10.700C4 8 6 6 9 2z"/>',
   rush: '<path d="M10 2 4 10h4l-1 6 6-8H9z"/>', cutoff: '<circle cx="9" cy="9" r="6.500"/><path d="M9 5v4l-3 2"/>', late: '<path d="M1.500 4h9v8h-9zM10.500 7h3l3 3v2h-6z"/><circle cx="5" cy="13.500" r="1.500"/><circle cx="13" cy="13.500" r="1.500"/>', leave: '<circle cx="6.500" cy="5" r="2.500"/><path d="M2 15c0-3 2-4.500 4.500-4.500M11 12h5m-2-2 2 2-2 2"/>',
   temps: '<circle cx="6.500" cy="5" r="2.500"/><path d="M2 15c0-3 2-4.500 4.500-4.500S11 12 11 15M14 5v5m-2.500-2.500h5"/>', flex: '<path d="M2 6h11m-3-3 3 3-3 3M16 12H5m3-3-3 3 3 3"/>', hold: '<path d="M5 2h8M5 16h8M6 2c0 4 6 4 6 7s-6 3-6 7M12 2c0 4-6 4-6 7s6 3 6 7"/>' };
-const liveSims = () => [app.man, app.auto].filter(s => s && !s.ended);
+const liveSims = () => [app.man, app.auto, vsOn() && vs.s].filter(s => s && !s.ended);
 function openEvents(btn) {
   const again = pop && pop.dataset.for === btn.id; closePop(); if (again) return;
   const list = g => Object.entries(EV.KINDS).filter(([k, o]) => o.group === g && (k !== 'crane' || (app.auto && app.auto.auto)) && !(app.mode === 'auto' && cur().auto && ['fork', 'spill', 'leave', 'temps', 'flex'].includes(k))), on = k => liveSims().some(s => EV.KINDS[k].can(s));
@@ -2783,7 +2861,7 @@ function openEvents(btn) {
   document.body.appendChild(pop); const r = btn.getBoundingClientRect(); pop.style.left = clamp(r.right - pop.offsetWidth, 12, Math.max(12, innerWidth - pop.offsetWidth - 12)) + 'px'; pop.style.top = Math.max(12, Math.min(r.top - pop.offsetHeight - 8, innerHeight - pop.offsetHeight - 12)) + 'px';
   pop.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.tr) { app.set.trouble = b.dataset.tr; touch('trouble'); closePop(); restart(false); renderTech(); setPlay(true); return; }
+    if (b.dataset.tr) { app.set.trouble = b.dataset.tr; touch('trouble'); closePop(); restartNow(); setPlay(true); return; }
     closePop(); happen(b.dataset.ev);
   });
   const f = pop.querySelector('button:not([disabled])'); if (f) f.focus({ preventScroll: true });
@@ -2826,7 +2904,7 @@ function openCustomize(btn) {
 document.addEventListener('pointerdown', e => { if (pop && !pop.contains(e.target) && !e.target.closest('#custBtn,#evBtn,#actBtn')) closePop(); if (!$('#legend').hidden && !e.target.closest('#legend,#keyBtn')) toggleKey(false); });
 document.addEventListener('keydown', e => {
   if (view3.v && view3.v.opening() && !e.target.closest('#opener')) view3.v.endIntro(true);
-  if (e.key === 'Escape') { if (duo.on) return closeDuo(); if (!$('#realBox').hidden) return closeReal(); if (!$('#cadBox').hidden) return closeCad(); if (!$('#dataBox').hidden) return closeData(); if (pop) return closePop(); if (!$('#legend').hidden) return toggleKey(false); if (app.panel) return openPanel(null); }
+  if (e.key === 'Escape') { if (duo.on) return closeDuo(); if (!$('#realBox').hidden) return closeReal(); if (!$('#cadBox').hidden) return closeCad(); if (!$('#dataBox').hidden) return closeData(); if (pop) return closePop(); if (!$('#legend').hidden) return toggleKey(false); if (app.starting && wiz.keep) return runStart(); }
   if (e.key === ' ' && duo.on && !e.target.closest('button,select')) { e.preventDefault(); return duoPlay(!duo.playing); }
   if (e.key === ' ' && !app.starting && !e.target.closest('button,input,select,a,summary,[role=dialog]')) { e.preventDefault(); setPlay(!app.playing); }
 });
@@ -2851,7 +2929,7 @@ const SITS = [
   { k: 'rough', name: 'Rough day', sub: 'Breakdowns, rush orders, a spill and more', patch: () => ({ trouble: 'rough' }) },
   { k: 'surge', name: '40% more orders', sub: 'A promotion lands on a normal day', patch: () => ({ mult: Math.min(3, +(app.set.mult * 1.4).toFixed(1)) }) },
 ];
-app.sit = 'typical'; app.sitBase = {}; app.panel = null; app.starting = false;
+app.sit = 'typical'; app.sitBase = {}; app.starting = false;
 const touch = k => { delete app.sitBase[k]; };   // a value the person sets by hand stays when the kind of day changes
 function setSit(k, run = true) {
   Object.assign(app.set, app.sitBase); app.sitBase = {}; app.sit = k;
@@ -2859,95 +2937,108 @@ function setSit(k, run = true) {
   if (k === 'peak') app.basis = 'day';
   syncSliders(); renderSits(); renderScen(); renderSeason(); if (run) { restart(false); renderTech(); } else renderSetbar();
 }
-function renderSits() { $('#sits').innerHTML = SITS.map(s => `<button type="button" data-k="${s.k}" aria-pressed="${app.sit === s.k}" title="${esc(s.sub)}">${s.name}</button>`).join(''); }
-$('#sits').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.k !== app.sit) { setSit(b.dataset.k); setPlay(true); } });
+function renderSits() { $('#sitSub').textContent = SITS.find(s => s.k === app.sit).sub + '.'; $('#sits').innerHTML = SITS.map(s => `<button type="button" data-k="${s.k}" aria-pressed="${app.sit === s.k}" title="${esc(s.sub)}">${s.name}</button>`).join(''); }
+$('#sits').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.k !== app.sit) { setSit(b.dataset.k); if (!app.starting) setPlay(true); } });
 const IC = p => `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const TNAME = { asrs: 'AS/RS', arms: 'robot arms', af: 'auto forklifts', amr: 'AMRs', ptl: 'pick-to-light', shuttle: 'shuttles' };
 const techOn = () => Object.keys(TNAME).filter(k => app.tech[k] && !techState(k).dis && !(k === 'asrs' && app.tech.arms));
 const PANES = [
-  { k: 'storage', name: 'Storage', ic: IC('<path d="M2.5 2v14M15.5 2v14M2.5 7h13M2.5 13h13M5 4.5h3V7H5zM10 10h3v3h-3z"/>'), v: () => [app.set.scenario === 'rows' ? (o => `${o.rowsS} single, ${o.rowsD} double`)(SITE.fitRows(layoutSet())) : SCEN.find(x => x.k === app.set.scenario).name, `${fmt((app.Gm || SITE.build(layoutSet())).stats.positions)} pallet positions`] },
-  { k: 'tech', name: 'Automation', ic: IC('<path d="M3 15h7M6.5 15V9.5L11 5M11 5l3.5 2M11 5l.5-3M14.5 7v3"/><circle cx="6.5" cy="9.5" r="1.3"/><circle cx="11" cy="5" r="1.3"/>'), v: () => app.mode === 'auto' ? ['Automated', techOn().map(k => TNAME[k]).join(', ') || 'nothing chosen yet'] : ['Manual crew', 'click to add robots'] },
-  { k: 'building', name: 'Building and dock', ic: IC('<path d="M2 16V6l7-4 7 4v10M5 16V9.5h8V16M5 12.7h8"/>'), v: () => [`${fmt(app.set.width)} × ${fmt(app.set.depth)} ft`, `${app.set.nIn} in, ${app.set.nOut} out doors`] },
-  { k: 'crew', name: 'Crew', ic: IC('<circle cx="6.5" cy="5.5" r="2.7"/><path d="M1.5 15.5c0-3 2-5 5-5s5 2 5 5M12 3.2a2.5 2.5 0 0 1 0 4.8M13.5 11c1.9.6 3 2.200 3 4.500"/>'), v: () => [`${app.set.receivers + app.set.forklifts + app.set.pickers + app.set.shippers} on the floor`, app.set.absentP > 0 ? `${app.set.absentP}% called in sick` : `${app.set.pickers} pickers, ${app.set.forklifts} drivers`] },
-  { k: 'pick', name: 'Picking', ic: IC('<path d="M2 3h2l2.200 8.500h8L16 5.500H5"/><circle cx="7.300" cy="14.700" r="1.200"/><circle cx="13" cy="14.700" r="1.200"/>'), v: () => [`${PICKS.pickMethod.find(x => x.k === app.set.pickMethod).name} picking`, `${PICKS.route.find(x => x.k === app.set.route).name.replace('path', 'route')}${/path/.test(PICKS.route.find(x => x.k === app.set.route).name) ? '' : ' route'}${app.set.pickMethod !== 'zone' && app.set.palTrip > 1 ? ', 2 pallets' : ''}`] },
-  { k: 'data', name: 'Orders and data', ic: IC('<path d="M3 4.500c0-1.400 2.700-2.500 6-2.500s6 1.100 6 2.500S12.300 7 9 7 3 5.900 3 4.500zM3 4.500v9C3 14.900 5.700 16 9 16s6-1.100 6-2.500v-9M3 9c0 1.400 2.700 2.500 6 2.500S15 10.400 15 9"/>'), v: () => [realDay() ? dayText(realDay()) : isSample() ? 'Sample data' : app.data.name, app.plan ? `${fmt(app.plan.orders.length)} orders, ${fmt(app.plan.orders.reduce((a, o) => a + o.lines.length, 0))} lines` : 'or upload yours'] },
-  { k: 'shift', name: 'Shift and standards', ic: IC('<circle cx="9" cy="9" r="7"/><path d="M9 4.800V9l2.800 1.800"/>'), v: () => [`${hhmm(app.plan.shift.start / 60)} to ${hhmm(app.set.shiftEnd)}`, app.set.early ? `${app.set.early} min of it overtime` : app.set.later ? `trucks ${app.set.later} min later` : app.set.breaks ? 'breaks and lunch' : 'no breaks'] },
+  { k: 'storage', name: 'Storage', v: () => [app.set.scenario === 'rows' ? (o => `${o.rowsS} single, ${o.rowsD} double`)(SITE.fitRows(layoutSet())) : SCEN.find(x => x.k === app.set.scenario).name, `${fmt((app.Gm || SITE.build(layoutSet())).stats.positions)} pallet positions`] },
+  { k: 'tech', name: 'Automation', v: () => app.mode === 'auto' ? [AUTS.find(a => a.k === autoOf(app.mode, app.tech)).name, techOn().map(k => TNAME[k]).join(', ') || 'nothing chosen yet'] : ['No automation', 'people do every move'] },
+  { k: 'building', name: 'Building and dock', v: () => [`${fmt(app.set.width)} × ${fmt(app.set.depth)} ft`, `${app.set.nIn} in, ${app.set.nOut} out doors`] },
+  { k: 'crew', name: 'Crew', v: () => [`${app.set.receivers + app.set.forklifts + app.set.pickers + app.set.shippers} on the floor`, app.set.absentP > 0 ? `${app.set.absentP}% called in sick` : `${app.set.pickers} pickers, ${app.set.forklifts} drivers`] },
+  { k: 'pick', name: 'Picking', v: () => [`${PICKS.pickMethod.find(x => x.k === app.set.pickMethod).name} picking`, `${PICKS.route.find(x => x.k === app.set.route).name.replace('path', 'route')}${/path/.test(PICKS.route.find(x => x.k === app.set.route).name) ? '' : ' route'}${app.set.pickMethod !== 'zone' && app.set.palTrip > 1 ? ', 2 pallets' : ''}`] },
+  { k: 'data', name: 'Orders and data', v: () => [realDay() ? dayText(realDay()) : isSample() ? 'Sample data' : app.data.name, app.plan ? `${fmt(app.plan.orders.length)} orders, ${fmt(app.plan.orders.reduce((a, o) => a + o.lines.length, 0))} lines` : 'or upload yours'] },
+  { k: 'shift', name: 'Shift and standards', v: () => [`${hhmm(app.plan.shift.start / 60)} to ${hhmm(app.set.shiftEnd)}`, app.set.early ? `${app.set.early} min of it overtime` : app.set.later ? `trucks ${app.set.later} min later` : app.set.breaks ? 'breaks and lunch' : 'no breaks'] },
 ];
-function renderSetbar() {
-  const bar = $('#setbar'); if (!bar.children.length) bar.innerHTML = PANES.map(p => `<button type="button" data-p="${p.k}" aria-controls="settings" title="${p.name}"><i>${p.ic}</i><b></b><span></span></button>`).join('');
-  for (const p of PANES) { const b = bar.querySelector(`[data-p=${p.k}]`), [v, s] = p.v(); b.setAttribute('aria-expanded', app.panel === p.k); b.setAttribute('aria-label', `${p.name}: ${v}, ${s}`); b.children[1].textContent = v; b.children[2].textContent = s; }
-}
-function openPanel(k) {
-  const was = app.panel; app.panel = k; $('#settings').hidden = !k;
-  if (k) { $$('#settings section[data-p]').forEach(x => { x.hidden = x.dataset.p !== k; }); $('#dTitle').textContent = PANES.find(p => p.k === k).name; $('#settings .db').scrollTop = 0; $('#dClose').focus({ preventScroll: true }); }
-  else if (was) $(`#setbar [data-p=${was}]`).focus({ preventScroll: true });
-  renderSetbar();
-}
-$('#setbar').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openPanel(app.panel === b.dataset.p ? null : b.dataset.p); });
-$('#dClose').addEventListener('click', () => openPanel(null));
+function renderSetbar() { const v = k => PANES.find(p => p.k === k).v(), b = v('building'), d = v('data'), t = [d[0], d[1], b[0], b[1], v('storage')[0], v('crew')[0], v('pick')[0], v('tech')[0], SITS.find(s => s.k === app.sit).name].join(' · '); $('#setSum').textContent = t; $('#setSum').title = t; }
+const openPanel = k => { const i = WIZ.findIndex(w => w.k === k); if (i >= 0) openStart(i); };
 $('#fullBtn').addEventListener('click', () => { const el = document.documentElement; if (document.fullscreenElement) document.exitFullscreen(); else if (el.requestFullscreen) el.requestFullscreen().catch(() => {}); });
 
-/* ================= start screen: your data, your warehouse, your goal, then watch the day ================= */
+/* ================= the setup: seven steps from your orders to the day to run =================
+   The first time, a person goes through every step before the day runs. Later the same steps open from the top of the page, at any step;
+   a change restarts the day, and leaving without one carries on where the day was. */
 const TOURIC = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.600"/><path d="m10.600 5.400-1.500 3.700-3.700 1.500 1.500-3.700z"/></svg>';
-const OPSM = [
-  { k: 'manual', name: 'Manual crew', sub: 'Pickers, reach trucks, pallet jacks', on: () => app.mode === 'manual', go: () => { app.mode = 'manual'; } },
-  { k: 'assist', name: 'Crew with robots', sub: 'Mobile robots, driverless trucks and pick-to-light help the crew', on: () => app.mode === 'auto' && !asrsOn(), go: () => { app.mode = 'auto'; Object.assign(app.tech, { asrs: false, arms: false, af: true, amr: true, ptl: true }); } },
-  { k: 'auto', name: 'Fully automated', sub: 'Crane storage up to 60 ft high and robot arms that build the pallets', on: () => app.mode === 'auto' && asrsOn(), go: () => { app.mode = 'auto'; Object.assign(app.tech, { asrs: true, arms: true, af: true, amr: true }); } },
-];
-const CREW = [['pickers', 'Pickers'], ['forklifts', 'Reach trucks'], ['receivers', 'Receivers'], ['shippers', 'Shippers'], ['wrappers', 'Stretch wrappers']], GOALS = [0.95, 0.98, 0.99, 1];
+const GOALS = [0.95, 0.98, 0.99, 1];
 const goalSeg = off => `<div class="seg" role="group" aria-label="Orders that must leave on time">${GOALS.map(g => `<button type="button" data-goal="${g}" aria-pressed="${app.goal === g}" ${off ? 'disabled' : ''}>${Math.round(100 * g)}%</button>`).join('')}</div>`;
-function renderStart() {
-  const G = SITE.build(layoutSet()), n = app.set.receivers + app.set.forklifts + app.set.pickers + app.set.shippers, d = app.data, sf = sfNow(), sample = isSample(), D = d.orders && d.orders.days, auto = app.mode === 'auto' && asrsOn();
-  const opt = (g, k, on, b, sub, svg = '') => `<button type="button" class="opt" data-g="${g}" data-k="${k}" aria-pressed="${on}">${svg}<b>${b}</b><span>${sub}</span></button>`;
-  const keep = $('#stbox').scrollTop, up = '<svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 19V5M9.500 10.500 15 5l5.500 5.500M4 19v4a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-4"/></svg>';
-  const mine = !sample || !!D, got = sample ? 'Four weeks of sample orders' : esc(d.name);
-  $('#stbox').innerHTML = `<div class="sthead"><div><h1 id="stTitle">What does your warehouse need to ship on time?</h1><p class="sub">Built for a distribution center or 3PL that misses its ship times. Plug in your orders and your building, watch the day run, then see what fixes it and what it pays back: more people, better picking and slotting, or automation.</p></div><button type="button" class="btn tourbtn" data-a="tour">${TOURIC}Show me around</button></div>
-    <div class="stq" data-st="data"><div><b>1. Your data</b><span>What you ship, and when</span></div><div class="opts srcs">
-      <button type="button" class="opt drop side${mine ? ' has' : ''}" data-g="src" data-k="mine" aria-pressed="${mine}">${mine ? '' : up}<b>${mine ? got : 'Drop your Excel or CSV export here'}</b><span>${mine ? `${fmt(d.skus.length)} products${D ? `, ${D.length} day${D.length > 1 ? 's' : ''} of real orders` : ''}. Click to change it` : 'Products or orders are enough. Click to see what the file needs; it stays in this browser'}</span></button>
-      ${opt('src', 'sample', !mine, SAMPLE, `${fmt(SD.sampleData().skus.length)} products, 14 trailers a day. A good way to try it first`)}</div></div>
-    <div class="stq" data-st="setup"><div><b>2. Your warehouse today</b><span>As it is now. You try changes later</span></div><div class="stk"><div data-fit>${fitHtml()}</div>
-      <button type="button" class="opt drop side cadopt${app.set.plan || app.cad.used ? ' has' : ''}" data-a="cad">${CADIC}<b>${app.cad.used ? esc(app.cad.used.name) : 'Start from your AutoCAD drawing'}</b><span>${app.cad.used ? `${app.cad.used.say}. Click to look again or change it` : 'A DXF of the floor plan gives the building, dock doors and racks. Or describe them yourself below'}</span></button>
-      <div class="opts">${OPSM.map(o => opt('op', o.k, o.on(), o.name, o.sub)).join('')}</div><div class="opts">${scens().map(s => opt('sc', s.k, app.set.scenario === s.k, s.name, s.sub, scenSvg(s.k))).join('')}</div>
-      ${app.set.scenario === 'rows' && !auto ? `<div>${mixHtml('ms')}</div>` : ''}
-      ${auto ? '' : `<div class="crewrow">${CREW.map(([k, l]) => { const el = $('#' + k), v = app.set[k]; return `<div class="cstep"><span id="cs-${k}">${l}</span><div role="group" aria-labelledby="cs-${k}"><button type="button" data-g="crew" data-k="${k}" data-d="-1" aria-label="One less" ${v <= +el.min ? 'disabled' : ''}>−</button><b aria-live="polite">${v}</b><button type="button" data-g="crew" data-k="${k}" data-d="1" aria-label="One more" ${v >= +el.max ? 'disabled' : ''}>+</button></div></div>`; }).join('')}</div>`}</div></div>
-    <div class="stq" data-st="goal"><div><b>3. Your goal</b><span>And the kind of day to run</span></div><div class="goalrow"><div><span class="lb">Orders that must leave on time</span>${goalSeg()}</div><div><span class="lb">Kind of day. ${SITS.find(s => s.k === app.sit).sub}</span><div class="seg" role="group" aria-label="Kind of day">${SITS.map(s => `<button type="button" data-g="sit" data-k="${s.k}" aria-pressed="${app.sit === s.k}" title="${esc(s.sub)}">${s.name}</button>`).join('')}</div></div></div></div>
-    <div class="stfoot"><p><b>${fmt((realDay() ? realDay().cases : d.skus.reduce((a, s) => a + s.d, 0) * sf.out) * app.set.mult)}</b> cases to ship, <b>${n}</b> people on the floor, <b>${fmt(G.stats.positions)}</b> pallet positions, <b>${app.set.nIn + app.set.nOut}</b> dock doors${known.ready() ? '<span class="stnow">Short on time? <button type="button" class="lk" data-a="case">Go straight to the finished business case for the sample</button></span>' : ''}</p><button class="btn go" data-a="tune">Fine-tune first</button><button class="btn pri go" data-a="go">Run the day</button></div>`;
-  $('#stbox').scrollTop = keep;
+const WIZ = [
+  { k: 'data', name: 'Orders', h: 'What do you ship?', p: 'Load your own orders or products, or use the sample to see how it works.' },
+  { k: 'building', name: 'Building and doors', h: 'What does your building look like?', p: 'Its size, its ceiling and how many dock doors it has.' },
+  { k: 'storage', name: 'Storage', h: 'How do you store pallets?', p: 'The racks decide how many pallets fit and how many products can be picked without a reach truck.' },
+  { k: 'crew', name: 'People', h: 'Who works the shift?', p: 'The crew you have today. Later you can see whether it is enough.' },
+  { k: 'pick', name: 'Picking', h: 'How do you pick orders?', p: 'Walking is often the largest part of picking, so the method, the route and the places of the products matter most.' },
+  { k: 'tech', name: 'Automation', h: 'Do you want to test automation?', p: 'Stay manual, or choose how far to go and how many machines. You can change this later in the Automation tab.' },
+  { k: 'shift', name: 'Day and goal', h: 'Which day do you want to run?', p: 'The kind of day, the shift and how many orders must leave on time.' },
+];
+const wiz = { at: 0, seen: 0, done: EMBED || new URLSearchParams(location.search).has('go'), keep: null, play: true, pic: null };
+const wizKey = () => JSON.stringify([app.set, app.sit, app.mode, app.mode === 'auto' ? [app.tech, app.fleet] : 0, app.std, app.perf, app.seed]);
+// the running day, to go back to when nothing was changed or the changes are undone
+const SNAP = ['data', 'src', 'sit', 'mode', 'show', 'basis', 'seed', 'man', 'auto', 'plan', 'Gm', 'Ga', 'asrsN', 'cranesAuto', 'endShown', 'raw', 'file', 'fit', 'match'], SNAPC = ['set', 'sitBase', 'tech', 'fleet', 'std', 'perf', 'cad'];
+const snap = () => ({ key: wizKey(), job: jobNow(), t: cur().t, end: $('#endbar').hidden, ...Object.fromEntries([...SNAP.map(k => [k, app[k]]), ...SNAPC.map(k => [k, { ...app[k] }])]) });
+function putBack(K) {
+  clearTimeout(restartT); restartT = 0; if (app.man === K.man && wizKey() === K.key) return; for (const k of SNAP) app[k] = K[k]; for (const k of SNAPC) app[k] = { ...K[k] };
+  saveLayout(); syncSliders(); renderScen(); renderSits(); renderStd(); renderFit(); renderSeason(); renderDataHint(); renderHints(); renderLegend(); showSeg(); renderTech(); renderSetbar(); buildMarkers(); app.sel = null; rend.key = ''; fitView(true); $('#endbar').hidden = K.end; updateKpis(); vsSync();
 }
-function openStart() { app.starting = true; app.bg = 0; setPlay(false); openPanel(null); closePop(); renderStart(); $('#start').hidden = false; $('#stbox [data-a=go]').focus({ preventScroll: true }); }
-function closeStart(panel) { app.starting = false; $('#start').hidden = true; setMode(app.mode); setPlay(!reduceMotion || !panel); if (panel) openPanel(panel); }
-$('#setupBtn').addEventListener('click', openStart);
-$('#start').addEventListener('change', e => { const k = e.target.dataset.rows; if (!k) return; setRows(k, +e.target.value || 0); renderScen(); renderStart(); $(`#stbox [data-rows="${k}"]`).focus({ preventScroll: true }); });
+const wizChanged = () => !!wiz.keep && (wiz.keep.data !== app.data || wiz.keep.key !== wizKey());
+const put = (el, h) => { if (el._h === h) return; el._h = h; const a = el.contains(document.activeElement) && document.activeElement, sel = a && (a.dataset.a ? `[data-a="${a.dataset.a}"]` : a.dataset.goal ? `[data-goal="${a.dataset.goal}"]` : a.dataset.k ? `[data-k="${a.dataset.k}"]` : a.dataset.go ? `[data-go="${a.dataset.go}"]` : ''); el.innerHTML = h; const b = sel && el.querySelector(sel); if (b) b.focus({ preventScroll: true }); };
+function wizTop() {   // what comes above the settings of a step
+  const k = WIZ[wiz.at].k, d = app.data, D = d.orders && d.orders.days, mine = !isSample() || !!D;
+  if (k === 'shift') return `<div class="goalrow"><div><span class="lb">Orders that must leave on time</span>${goalSeg()}</div></div>`; if (k !== 'data') return '';
+  const up = '<svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 19V5M9.500 10.500 15 5l5.500 5.500M4 19v4a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-4"/></svg>';
+  return `<div class="opts srcs"><button type="button" class="opt drop side${mine ? ' has' : ''}" data-k="mine" aria-pressed="${mine}">${mine ? '' : up}<b>${mine ? isSample() ? 'Four weeks of sample orders' : esc(d.name) : 'Use your own data'}</b><span>${mine ? `${fmt(d.skus.length)} products${D ? `, ${D.length} day${D.length > 1 ? 's' : ''} of real orders` : ''}. Click to change it` : 'Drop an Excel or CSV export here, or click to see what the file needs. It stays in this browser'}</span></button>
+    <button type="button" class="opt" data-k="sample" aria-pressed="${!mine}"><b>Use the sample</b><span>A consumer-goods distributor with ${fmt(SD.sampleData().skus.length)} products and 14 trailers a day</span></button></div><div data-fit>${fitHtml()}</div>`;
+}
+function renderStart() {
+  const W = WIZ[wiz.at], first = !wiz.keep, last = wiz.at === WIZ.length - 1, moved = wizChanged(), list = moved ? changes(wiz.keep.job, jobNow()) : [];
+  $('#stKick').textContent = first ? `Set up your simulation, step ${wiz.at + 1} of ${WIZ.length}` : 'Tailor the simulation to your operation'; $('#stTitle').textContent = W.h; $('#stSub').textContent = W.p;
+  put($('#wsteps'), WIZ.map((w, i) => `<li><button type="button" data-go="${i}" class="${first && i < wiz.seen || !first ? 'done' : ''}" ${i === wiz.at ? 'aria-current="step"' : ''} ${first && i > wiz.seen ? 'disabled title="Go through the steps before it first"' : ''} aria-label="${w.name}">${w.name}</button></li>`).join(''));
+  const warn = $('#wwarn'), t0 = hhmm(app.plan.shift.start / 60); warn.hidden = first;
+  if (!first) put(warn, moved ? `<b>The day restarts at ${t0}.</b> You changed ${list.length ? esc(list.slice(0, 3).map(([l, x, y]) => `${l.toLowerCase()} from ${x} to ${y}`).join(', ')) + (list.length > 3 ? ` and ${list.length - 3} more` : '') : 'the setup'}.` : `<b>Changing a setting restarts the day.</b> Leave everything as it is and the day carries on at ${wiz.keep.man.clock(wiz.keep.t)}.`);
+  put($('#wdyn'), wizTop()); for (const x of $$('#settings section[data-p]')) x.hidden = x.dataset.p !== W.k;
+  put($('#wsum'), WIZ.map((w, i) => { const [v, sub] = PANES.find(p => p.k === w.k).v(); return `<div class="${i === wiz.at ? 'on' : first && i > wiz.seen ? 'off' : ''}"><dt>${w.name}</dt><dd>${esc(v)} <span>${esc(sub)}</span></dd></div>`; }).join(''));
+  put($('#wfoot'), `<p>${first ? last ? 'That is everything. You can change any of it later.' : `Next: ${WIZ[wiz.at + 1].name.toLowerCase()}` : ''}</p>${moved ? '<button type="button" class="btn go" data-a="undo">Undo my changes</button>' : ''}${wiz.at ? '<button type="button" class="btn go" data-a="back">Back</button>' : ''}${last ? '' : `<button type="button" class="btn go${first ? ' pri' : ''}" data-a="next">Next</button>`}${last || !first ? `<button type="button" class="btn pri go" data-a="go">${first ? 'Run the day' : moved ? 'Restart the day' : 'Back to the day'}</button>` : ''}`);
+}
+function wizGo(i) { wiz.at = clamp(i, 0, WIZ.length - 1); wiz.seen = Math.max(wiz.seen, wiz.at); renderStart(); $('#wmain').scrollTop = 0; }
+function openStart(i = 0) {
+  if (!app.starting) { clearTimeout(restartT); if (restartT) { restartT = 0; restart(false); } wiz.keep = wiz.done ? snap() : null; wiz.play = app.playing; app.starting = true; app.bg = 0; setPlay(false); closePop(); $('#note1').hidden = true; }
+  placeTech(); renderTech(); $('#start').hidden = false; wizGo(i); $('#wfoot .pri').focus({ preventScroll: true });
+}
+function runStart() {
+  const first = !wiz.keep, same = !first && !wizChanged(), film = first && view3.canOpen(), K = wiz.keep; clearTimeout(restartT); restartT = 0;
+  app.starting = false; wiz.done = true; wiz.keep = null; $('#start').hidden = true; if (same) putBack(K); else { app.film = film; restart(false); app.film = false; } placeTech(); renderTech(); setPlay(same ? wiz.play : true); if (film) view3.opening();
+}
+// without the opening shot, for the walkthrough
+function closeStart() { if (!app.starting) return; view3.seen = true; runStart(); }
+$('#setupBtn').addEventListener('click', () => { endAround(); openStart(0); });
 $('#start').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return; const { g, k, a, d, goal } = b.dataset;
-  if (a === 'cad') return; if (a === 'tour') return showAround(); if (a === 'case') { closeStart(); setTab('case'); findBest(); return renderCase(true); } if (goal) { setGoal(+goal); renderStart(); return $(`#stbox [data-goal="${goal}"]`).focus({ preventScroll: true }); }
-  if (a === 'go') { const film = app.film = view3.canOpen(); closeStart(); app.film = false; if (film) view3.opening(); return; } if (a === 'tune') return closeStart('building');
-  if (g === 'op') OPSM.find(o => o.k === k).go(); else if (g === 'sc') { pickScen(k); renderScen(); } else if (g === 'rows') { setRows(k, SITE.fitRows(layoutSet())[k] + +d); renderScen(); } else if (g === 'sit') setSit(k, false); else if (g === 'crew') { app.set[k] = clamp(app.set[k] + +d, +$('#' + k).min, +$('#' + k).max); touch(k); syncSliders(); }
-  else if (g === 'src') { if (k === 'mine') return openData(); setSrc('sample'); }
-  renderStart(); const f = $(`#stbox [data-g="${g}"][data-k="${k}"]${d ? `[data-d="${d}"]:enabled` : ''}`); if (f) f.focus({ preventScroll: true });
+  const b = e.target.closest('button'); if (!b || b.closest('#settings')) return; const { a, k, go, goal } = b.dataset;
+  if (go != null) wizGo(+go); else if (a === 'next') { wizGo(wiz.at + 1); $('#wfoot .pri').focus({ preventScroll: true }); } else if (a === 'back') wizGo(wiz.at - 1); else if (a === 'go') runStart(); else if (a === 'undo') { putBack(wiz.keep); renderStart(); $('#wfoot .pri').focus({ preventScroll: true }); }
+  else if (a === 'tour') showAround(); else if (goal) { setGoal(+goal); renderStart(); } else if (k === 'mine') openData(); else if (k === 'sample') { setSrc('sample'); renderStart(); }
 });
+// the floor plan next to the steps shows the building as it is set so far
+function wizPic(now) { const c = $('#wcv'), P = wiz.pic || (wiz.pic = newSide(c)); if (!c.clientWidth || (P.s === cur() && P.w0 === c.clientWidth && now - (P.at || 0) < 1500)) return; if (P.s !== cur()) P.r.key = ''; P.s = cur(); P.w0 = c.clientWidth; P.at = now; paintSide(P, now); }
 
 /* ================= show me around: a walkthrough on the real screen =================
    Each stop lights up one part, says what it is for and how to use it. The lit part stays usable, so people can try it right there. */
 const run2 = min => { for (const s of [app.man, app.auto]) if (s) while (s.t < min * 60 && !s.ended) stepSim(s, 0.5); };
-const onFloor = tab => { if (app.starting) closeStart(); openPanel(null); if (app.tab !== tab) setTab(tab); if (cur().t < 5400) run2(100); $('#endbar').hidden = true; setPlay(true); };
+const onFloor = tab => { if (app.starting) closeStart(); if (app.tab !== tab) setTab(tab); if (cur().t < 5400) run2(100); $('#endbar').hidden = true; setPlay(true); };
 const STOPS = [
-  { at: '#stbox [data-st=data]', go: () => { if (!app.starting) openStart(); $('#start').scrollTop = 0; }, t: 'Start with your data', p: 'Drop an Excel or CSV export of your orders or your products here. Click it to see which columns it reads and to get a template. No file at hand? Stay on the sample.', y: 'Nothing is uploaded: the file is read in your browser.' },
-  { at: '#stbox [data-st=setup]', to: '#stbox [data-st=goal]', go: () => { if (!app.starting) openStart(); }, t: 'Describe your warehouse as it is now', p: 'Drop an AutoCAD drawing (DXF) to get your own building, doors and racks, or choose a layout. Then set who does the work and how many people you have. Below it, choose how many orders must leave on time: everything is measured against that goal.', y: 'Enter what you have today; you try changes later. If your file does not describe the warehouse, one click sizes a building and crew for it.' },
+  { at: '#wmain', go: () => openStart(0), t: 'Start with your orders', p: 'Drop an Excel or CSV export of your orders or your products here. Click it to see which columns it reads and to get a template. No file at hand? Stay on the sample.', y: 'Nothing is uploaded: the file is read in your browser.' },
+  { at: '#wsteps', go: () => openStart(1), t: 'Describe your operation', p: 'Seven short steps: orders, building and doors, storage, people, picking, automation, and the day to run with your goal. The plan on the right follows what you choose.', y: 'Enter what you have today; you try changes later. An AutoCAD drawing (DXF) fills in the building for you.' },
   { at: '#v-floor', clear: '.transport', go: () => onFloor('live'), t: 'Watch the day run', p: 'Every truck, person and pallet moves through a whole shift. Drag to turn, scroll to zoom, and click anyone to follow them. The bar below sets the speed.', y: 'Press What if to break a reach truck or call in help, and see if the shift copes.' },
-  { at: '#dashp', go: () => onFloor('live'), t: 'Read how it is going', p: 'The line on top says whether orders will make their trailers and what holds the day back. When it has a fix, the button applies it and replays the same day.', y: 'Green is on target, red is off. Floor, Dock and Manager show different numbers. Is this realistic? puts the day next to published figures, and matches the crew to the rates in your own reports.' },
-  { at: () => app.panel ? '#settings' : '#setbar', go: () => onFloor('live'), t: 'Change anything', p: 'Racks, automation, building, crew, picking, orders and shift each open from here. The same orders run again with your change, so any difference comes from the change.', y: 'Open Picking and choose the shortest walking route.' },
-  { at: '#dashp', go: () => onFloor('best'), t: 'See what you really need', p: 'Run the what-ifs. Your days run again with four picking styles, better slotting and three levels of automation, each with the smallest crew that meets your goal. The last card is the answer.', y: 'Business case, the next tab, turns the answer into money for the person who decides: what it costs, when it pays back and what could go wrong. It also plays the answer next to today, on the same orders.' },
+  { at: '#dashp', go: () => onFloor('live'), t: 'Read how it is going', p: 'The line on top says whether orders will make their trailers and what holds the day back. When it has a fix, the button applies it and restarts the day.', y: 'Green is on target, red is off. Floor, Dock and Manager show different numbers. Is this realistic? puts the day next to published figures, and matches the crew to the rates in your own reports.' },
+  { at: '#setupBtn', go: () => onFloor('live'), t: 'Change your setup', p: 'This opens the same steps again. Changing a setting restarts the day, and the page says so before you do it. To see a change next to what you have now, use the Compare tab: both run at the same time.', y: 'Automation has a tab of its own, where you choose the technologies and see what they change.' },
+  { at: '#dashp', go: () => onFloor('best'), t: 'Let it find the best setup', p: 'You set the goal. It tries other ways of picking, better places for your products and automation on your own days, and finds the smallest crew that reaches the goal.', y: 'The Business case tab then turns the answer into money: what it costs, when it pays back and what could go wrong.' },
 ];
 let tour = null; const stopEl = S => $(typeof S.at === 'function' ? S.at() : S.at);
 function showAround(i = 0) {
   closePop(); if (!$('#dataBox').hidden) closeData(); if (!$('#cadBox').hidden) closeCad();
   if (!tour) { tour = document.createElement('div'); tour.className = 'around'; tour.innerHTML = '<div class="adim"></div><div class="aring"></div><div class="acard" role="dialog" aria-labelledby="aT" aria-describedby="aP" tabindex="-1"></div>'; document.body.appendChild(tour); document.body.classList.add('touring'); tour.back = document.activeElement; tour.addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (b) b.dataset.n === 'x' ? endAround() : b.dataset.n === 'data' ? (endAround(), openStart(), openData()) : showAround(+b.dataset.n); }); requestAnimationFrame(placeAround); }
-  const S = STOPS[i], last = i === STOPS.length - 1; tour.i = i; tour.key = ''; S.go(); const el = stopEl(S); if (el && app.starting) el.scrollIntoView({ block: 'center' }); else window.scrollTo(0, 0);
+  const S = STOPS[i], last = i === STOPS.length - 1; tour.i = i; tour.key = ''; S.go(); const el = stopEl(S); if (!app.starting) window.scrollTo(0, 0);
   tour.children[2].innerHTML = `<button type="button" class="x" data-n="x" aria-label="Close the walkthrough">×</button><small>${i + 1} of ${STOPS.length}</small><h2 id="aT">${S.t}</h2><p id="aP">${S.p}</p><p class="ay">${S.y}</p><div class="af"><span aria-hidden="true">${STOPS.map((_, j) => `<i${j === i ? ' class="on"' : ''}></i>`).join('')}</span>${i ? `<button type="button" class="btn" data-n="${i - 1}">Back</button>` : ''}${last ? `${isSample() && !app.data.orders ? '<button type="button" class="btn" data-n="data">Plug in my data</button>' : ''}<button type="button" class="btn pri" data-n="x">Got it</button>` : `<button type="button" class="btn pri" data-n="${i + 1}">Next</button>`}</div>`;
   tour.querySelector('.pri').focus({ preventScroll: true });
 }
-function endAround() { if (!tour) return; const b = tour.back; tour.remove(); tour = null; document.body.classList.remove('touring'); if (app.starting) $('#stbox [data-a=go]').focus({ preventScroll: true }); else if (b && b.isConnected && b.offsetParent) b.focus({ preventScroll: true }); }
+function endAround() { if (!tour) return; const b = tour.back; tour.remove(); tour = null; document.body.classList.remove('touring'); if (app.starting) $('#wfoot .pri').focus({ preventScroll: true }); else if (b && b.isConnected && b.offsetParent) b.focus({ preventScroll: true }); }
 // keeps the light on its target, and the card where there is room
 function placeAround() {
   if (!tour) return; requestAnimationFrame(placeAround); tour.hidden = !$('#dataBox').hidden || !$('#cadBox').hidden; if (tour.hidden) return; const S = STOPS[tour.i], el = stopEl(S); if (!el) return; const r1 = el.getBoundingClientRect(), r2 = (S.to && $(S.to) || el).getBoundingClientRect(), r0 = { left: r1.left, top: r1.top, right: Math.max(r1.right, r2.right), bottom: Math.max(r1.bottom, r2.bottom) }, W = innerWidth, H = innerHeight, m = 6, card = tour.children[2], cw = card.offsetWidth, ch = card.offsetHeight, key = [r0.left, r0.top, r0.right, r0.bottom, W, H, ch].map(Math.round).join(); if (key === tour.key) return; tour.key = key;
@@ -2960,7 +3051,7 @@ function placeAround() {
   if (!at) at = W < 760 ? [(W - cw) / 2, t > H * 0.5 ? 10 : H - ch - 10] : [Math.min(r - cw - 18, W - cw - 10), S.clear ? clamp($(S.clear).getBoundingClientRect().top - ch - 18, 10, H - ch - 10) : 10 + ch - t < b - (H - ch - 10) ? 10 : H - ch - 10];   // no room beside it: over a corner of it, where it hides least
   card.style.transform = `translate(${Math.round(at[0])}px,${Math.round(at[1])}px)`; card.style.opacity = 1;
 }
-$('#tourBtn').innerHTML = TOURIC + 'Show me around'; $('#tourBtn').addEventListener('click', () => showAround());
+$('#tourBtn').innerHTML = $('#stTour').innerHTML = TOURIC + 'Show me around'; $('#tourBtn').addEventListener('click', () => showAround());
 document.addEventListener('keydown', e => { if (!tour) return; const to = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (e.key === 'Escape') { e.stopImmediatePropagation(); e.preventDefault(); endAround(); } else if (to && !/^(INPUT|SELECT)$/.test(document.activeElement.tagName) && STOPS[tour.i + to]) { e.stopImmediatePropagation(); e.preventDefault(); showAround(tour.i + to); } }, true);
 
 /* ================= loop ================= */
@@ -2972,17 +3063,20 @@ function frame(now) {
   if (app.playing && !app.skipping && sims.length) {
     // always whole half-second steps, so the day on screen ends exactly like the same day run in the background
     const pace = paceNow(); app.owed = Math.min(pace, (app.owed || 0) + dt * pace); const t0 = performance.now();
-    while (app.owed >= 0.5 && performance.now() - t0 < 26) { if (view3.on && view3.v && (app.owed < 1 || performance.now() - t0 > 18)) view3.v.mark(cur()); for (const s of sims) if (!s.ended) stepSim(s, 0.5); app.owed -= 0.5; }
+    if (vsBehind()) app.owed = 0;   // the changed side first replays the day up to now
+    while (app.owed >= 0.5 && performance.now() - t0 < 26) { if (view3.on && view3.v && (app.owed < 1 || performance.now() - t0 > 18)) view3.v.mark(cur()); for (const s of sims) if (!s.ended) stepSim(s, 0.5); if (vsOn()) { if (!sims.every(s => s.ended)) vsCatch(6); else if (!vs.s.ended) stepSim(vs.s, 0.5); } app.owed -= 0.5; }
   }
   if (duo.on) { duoFrame(now, dt); requestAnimationFrame(frame); return; }
-  if (!app.starting || app.bg++ < 60 || (view3.on && view3.v && !view3.v.S.sim)) { if (view3.on) view3.frame(now); else drawFrame(now); } else if (view3.v) view3.v.rest();   // behind the start screen the floor holds still
+  if (app.starting && app.man) wizPic(now);
+  if (vsOn() && !app.starting) { if (!app.skipping) vsCatch(24); for (const w of vs.W) paintSide(w, now); if (view3.v) view3.v.rest(); }
+  else if (!app.starting || app.bg++ < 60 || (view3.on && view3.v && !view3.v.S.sim)) { if (view3.on) view3.frame(now); else drawFrame(now); } else if (view3.v) view3.v.rest();   // behind the start screen the floor holds still
   if (now - uiT > 250 && app.man && !app.starting) {
     uiT = now; const s = cur();
-    $('#clock').textContent = s.clock(s.t); $('#tfill').style.width = (100 * s.t / s.plan.shift.len) + '%';
+    { const q = vsOn() && s.ended && !vs.s.ended && vsAt(vs.s) > vsAt(s) ? vs.s : s; $('#clock').textContent = q.clock(q.t); $('#tfill').style.width = Math.min(100, 100 * s.t / s.plan.shift.len) + '%'; }
     updateKpis(); updateFeed(); syncEvents(); if (app.sel && app.sel.agent) updateCard();
-    if (app.tab !== 'live') renderDash(false);
+    if (app.tab !== 'live') renderDash(false); if (vsOn()) vsUi();
     if (!$('#legend').hidden && $('#picNow')) $('#picNow').textContent = view3.speed();
-    if (sims.every(x => x.ended) && !app.endShown) { if (EMBED) { app.endShown = true; setTimeout(() => restart(true), 2500); } else showEnd(); }
+    if (sims.every(x => x.ended) && !(vsOn() && !vs.s.ended) && !app.endShown) { if (EMBED) { app.endShown = true; setTimeout(() => restart(true), 2500); } else showEnd(); }
   }
   requestAnimationFrame(frame);
 }
@@ -3009,14 +3103,19 @@ function openDuo(key) {
 }
 function closeDuo() { duo.on = false; duo.W = []; $('#duoBox').hidden = true; $('#dubox').innerHTML = ''; if (duo.play) setPlay(true); if (duo.back && duo.back.isConnected) duo.back.focus({ preventScroll: true }); }
 function duoPlay(on) { if (on && duo.ended) return openDuo(duo.W[1].o.key); duo.playing = on; const b = $('#duPlay'); b.setAttribute('aria-label', on ? 'Pause' : 'Play'); b.innerHTML = playIcon(on); }
+// one floor plan drawn on a canvas of its own, whole and centered
+const newSide = (cv, s) => { const st = document.createElement('canvas'); return { s, cv, g: cv.getContext('2d'), r: { base: 1, z: 1, top: 0, vx: 0, vy: 0, cssW: 0, cssH: 0, dpr: 1, st, sctx: st.getContext('2d'), key: '', resT: 0 } }; };
+function paintSide(w, now) {
+  const G = w.s.G, W = w.cv.clientWidth, H = w.cv.clientHeight, r = w.r; if (W < 40 || H < 40) return;
+  if (!r.key || r.cssW !== W || r.cssH !== H) { const ww = G.WX1 - G.WX0, wh = G.WY1 - G.WY0; r.cssW = W; r.cssH = H; r.dpr = Math.min(2, window.devicePixelRatio || 1); r.base = Math.min(W / ww, H / wh); r.vx = G.WX0 - (W / r.base - ww) / 2; r.vy = G.WY0 - (H / r.base - wh) / 2; r.key = ''; for (const c of [w.cv, r.st]) { c.width = Math.round(W * r.dpr); c.height = Math.round(H * r.dpr); } }
+  inView(w, () => { if (!rend.key || (w.s.dirtyRes && now - rend.resT > 1200)) { drawStatic(w.s); rend.key = 'on'; w.s.dirtyRes = false; rend.resT = now; } const g = w.g; g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(rend.st, 0, 0); setT(g); g.save(); g.beginPath(); g.rect(G.WX0, G.WY0, G.WX1 - G.WX0, G.WY1 - G.WY0); g.clip(); drawDyn(g, w.s, now); g.restore(); });
+}
 // both up to the time on the clock, in the same whole steps as every other run
 function duoRun(ms = 1e9) { const t0 = performance.now(); for (;;) { const L = duo.W.filter(w => !w.s.ended && w.start + w.s.t < duo.t); if (!L.length) return true; const w = L.sort((a, b) => a.start + a.s.t - b.start - b.s.t)[0]; stepSim(w.s, 0.5); if (performance.now() - t0 > ms) return false; } }
 function duoFrame(now, dt) {
   if (duo.playing) { if (duoRun(26)) duo.t = Math.min(duo.to, duo.t + dt * duo.speed); if (duo.W.every(w => w.s.ended)) duoEnd(); }
   for (const w of duo.W) {
-    const G = w.s.G, W = w.cv.clientWidth, H = w.cv.clientHeight, r = w.r; if (W < 40 || H < 40) continue;
-    if (r.cssW !== W || r.cssH !== H) { const ww = G.WX1 - G.WX0, wh = G.WY1 - G.WY0; r.cssW = W; r.cssH = H; r.dpr = Math.min(2, window.devicePixelRatio || 1); r.base = Math.min(W / ww, H / wh); r.vx = G.WX0 - (W / r.base - ww) / 2; r.vy = G.WY0 - (H / r.base - wh) / 2; r.key = ''; for (const c of [w.cv, r.st]) { c.width = Math.round(W * r.dpr); c.height = Math.round(H * r.dpr); } }
-    inView(w, () => { if (!rend.key || (w.s.dirtyRes && now - rend.resT > 1200)) { drawStatic(w.s); rend.key = 'on'; w.s.dirtyRes = false; rend.resT = now; } const g = w.g; g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(rend.st, 0, 0); setT(g); g.save(); g.beginPath(); g.rect(G.WX0, G.WY0, G.WX1 - G.WX0, G.WY1 - G.WY0); g.clip(); drawDyn(g, w.s, now); g.restore(); });
+    paintSide(w, now);
   }
   if (now - duo.ui > 200) { duo.ui = now; duoUi(); }
 }
@@ -3056,10 +3155,10 @@ renderSits(); renderTabs(); setPlay(app.playing);
 restart(false); renderHints(); renderDataHint(); renderTech();
 // It always opens in 3D, unless the browser cannot draw it; 2D is a click away and lasts until the page is closed. ?go opens straight on the running floor, ?view=2d opens in 2D.
 { const q = new URLSearchParams(location.search), v = q.get('view'); try { localStorage.removeItem('whs.dim'); } catch (e) {}   // older versions kept the choice of 2D
-  if (!EMBED && v !== '2d') view3.set(true); if (!EMBED && !q.has('go')) openStart(); }
-if (!EMBED) known.load().then(() => { if (app.tab === 'case') paintCaseRun(); if (!app.starting) return; const a = document.activeElement && document.activeElement.dataset.a; renderStart(); if (a) $(`#stbox [data-a="${a}"]`).focus({ preventScroll: true }); });
+  if (!EMBED && v !== '2d') view3.set(true); if (!EMBED && !q.has('go')) openStart(0); }
+if (!EMBED) known.load().then(() => { if (app.tab === 'case') paintCaseRun(); });
 requestAnimationFrame(frame);
-window.WHS = { EV, happen, openEvents, OPS, openStart, closeStart, openPanel, setSit, advice, view3, stepSim, app, rend, restart, setMode, setTab, applyData, skipToEnd, renderDash, openBrief, simBrief, known, duo, openDuo, scoreOf, pool, LAB, todayJob, findBest, caseNow, caseNums, caseBrief, addSetup, useSetup, SD, E, SITE, CO };
+window.WHS = { EV, happen, openEvents, OPS, openStart, closeStart, openPanel, wiz, vs, setSit, advice, view3, stepSim, app, rend, restart, setMode, setTab, applyData, skipToEnd, renderDash, openBrief, simBrief, known, duo, openDuo, scoreOf, pool, LAB, todayJob, findBest, caseNow, caseNums, caseBrief, addSetup, useSetup, SD, E, SITE, CO };
 })();
 </script>
 </body>
