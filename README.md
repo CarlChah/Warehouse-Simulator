@@ -12,7 +12,7 @@ Plug in your orders and your building, and watch the day run in 3D: every truck,
 
 Use the live link above, or download the repo and open `index.html`. It is one self-contained page: no install and no server. The files you load stay in your browser.
 
-**In a hurry?** Click through the seven setup steps with the sample as it is, open the **Business case** tab and press **Work it out**. The sample's days were simulated beforehand, so the answer is there in a moment; press **Run again** to watch them run live, as your own data does.
+**In a hurry?** Click through the seven setup steps with the sample as it is, open the **Business case** page. The sample's days were simulated beforehand, so the answer is there at once; press **Run again** to watch them run live, as your own data does.
 
 ## How it works
 
@@ -30,33 +30,37 @@ New to it? **Show me around** is a six-stop walkthrough on the real screen that 
 
 ### 2. Watch the day run
 
+The pages sit in one row at the top, and each one says what it is for. **Live** is the first.
+
 - **In 3D or as a floor plan:** follow a picker or a truck, or color the floor by storage fill or traffic. On a slow computer the 3D picture lowers its own detail to stay smooth; the Key has the setting.
 - **A dashboard with only what matters:** progress and projected finish by area, every departure against its cut-off, orders at risk, crew load, and one recommendation you can apply with a click.
 - **Break something:** a reach truck fails, the wrapper jams, a rush order lands, a carrier comes early. Then call temps, move people or ask a trailer to wait, and see if the shift copes.
 
 ### 3. Try a change next to what you have
 
-In the **Compare** tab the floor splits in two: your setup on the left, and the same orders and trucks with your change on the right, by the same clock. Try another picking method, route, rack layout, crew or automation, and see as it happens how many orders leave on time, how far people walk and who is busiest. To check that it was not one lucky day, run the setups over 1, 5 or 10 days.
+On the **Compare** page you pick a change, such as another route, two more pickers or double-deep racks, and the floor splits in two: your setup on the left, and the same orders and trucks with your change on the right, by the same clock. The numbers stand next to each floor and the differences count up as they happen: orders left on time and at risk, lines picked, miles walked and who is busiest. One click makes the change your setup. To check that it was not one lucky day, run the setups over 1, 5 or 10 days.
 
 ![Two setups on the same day, side by side](docs/compare.jpg)
 
-The **Automation** tab is where you choose technologies, from mobile robots to crane storage and robot arms, and how many of each. Your manual warehouse runs the same day, so the page shows what the automation changes and whether it pays back.
+On the **Automation** page you choose the technologies on the left, from mobile robots to crane storage and robot arms, and how many of each. Your warehouse runs the same day with and without them on the right, one at a time or side by side. When the shift ends, the page says what it costs and when it pays back.
+
+![The Automation page: technologies on the left, the same day without and with them on the right](docs/automation.jpg)
 
 ### 4. Let it find the best setup
 
-In the **Find the best setup** tab you choose the goal and the simulator looks for the way there. It runs your days as they are, then the same days with four picking styles, better slotting and three levels of automation. For each one, and for all of them together, it finds the smallest crew and the equipment that still meet your service level and get the day's pallets into the racks. About 180 whole shifts run in the background, in a minute or two.
+On the **Find the best setup** page you choose the goal and the simulator looks for the way there. It runs your days as they are, then the same days with four picking styles, better slotting and three levels of automation. For each one, and for all of them together, it finds the smallest crew and the equipment that still meet your service level and get the day's pallets into the racks. About 180 whole shifts run in the background, in a minute or two.
 
 ![The best setup for the goal: today, then other ways of picking, products moved, automation and the recommended setup](docs/improve.jpg)
 
 On the sample data, 26 people ship 76% of the orders on time today, and it would take 28 to reach 99% by working the same way. With wave picking, the shortest walking route, longer pallet jacks and 543 products moved to better places, 23 people do it, for 11% less a day than today.
 
-The list of moves can be downloaded, and a report prints the result. The tabs under Details go deeper into your data, the dock, storage layouts and twelve months of seasonality.
+The list of moves can be downloaded, and a report prints the result. The pages under Details go deeper into your data, the dock, storage layouts and twelve months of seasonality.
 
 ### 5. Decide, and see if it pays off
 
-The **Business case** tab answers three questions: what staying as you are costs, which option to choose, and how sure the answer is.
+The **Business case** page answers three questions: what staying as you are costs, which option to choose, and how sure the answer is.
 
-![The Business case tab: what staying as you are costs, the options, the recommended one and when it pays back](docs/case.jpg)
+![The Business case page: what staying as you are costs, the options, the recommended one and when it pays back](docs/case.jpg)
 
 On the sample data:
 
@@ -76,7 +80,7 @@ On the sample data:
 
 ![Today's warehouse and the recommended one side by side at 1:23 PM: 30 orders have missed their truck in one, none in the other](docs/side-by-side.jpg)
 
-Robots look good next to today. Next to better picking and slotting, their extra $1.15M takes almost five years to come back, so the advice is to change the way of working first. A crew only counts as enough when it also puts the day's pallets away: one that ships every order and leaves the dock full is not a saving. The tab also shows:
+Robots look good next to today. Next to better picking and slotting, their extra $1.15M takes almost five years to come back, so the advice is to change the way of working first. A crew only counts as enough when it also puts the day's pallets away: one that ships every order and leaves the dock full is not a saving. The page also shows:
 
 - **What to ask the carriers:** what later pickups are worth. In the sample, half an hour takes orders on time from 76% to 89% for free, and an hour to 93%. That is not the goal, but it is a phone call.
 - **Until it runs:** what overtime would do from next week. In the sample, the same 26 people starting an hour and a half earlier ship 100% on time, but that costs $34K a month in extra pay and saves $23K in late charges. It is a stopgap, and the case says so.
